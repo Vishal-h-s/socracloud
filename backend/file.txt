@@ -1,0 +1,2778 @@
+data
+├── ACM_Notebook_new
+│   ├── atcoder
+│   │   ├── internal_math.hpp
+│   │   ├── internal_type_traits.hpp
+│   │   └── modint.hpp
+│   ├── buffered_reader.h
+│   ├── DataStructure
+│   │   ├── BinaryTrie.h
+│   │   ├── DSU
+│   │   │   ├── DisjointSet.h
+│   │   │   ├── DSU_dynamic_connectivity.h
+│   │   │   ├── DSU_partially_persistent.h
+│   │   │   ├── DSU_partially_persistent_with_color.h
+│   │   │   ├── DSU_persistent.h
+│   │   │   ├── DSU_rollback.h
+│   │   │   └── DSU_weighted.h
+│   │   ├── Fenwick
+│   │   │   ├── Fenwick2D.h
+│   │   │   ├── Fenwick2D_smallN.h
+│   │   │   ├── Fenwick.h
+│   │   │   └── PartiallyPersistentFenwick.h
+│   │   ├── HeavyLight_adamant.h
+│   │   ├── HeavyLight.cpp
+│   │   ├── KDTree.h
+│   │   ├── LazySegTree.h
+│   │   ├── LCA.h
+│   │   ├── LCA_RMQ.h
+│   │   ├── LiChaoSegTree.h
+│   │   ├── LinkCutTree.h
+│   │   ├── misc
+│   │   │   ├── area_of_union_of_rectangles.h
+│   │   │   ├── ndvec.h
+│   │   │   └── offset_vector.h
+│   │   ├── Mo
+│   │   │   ├── MoAlgorithm.h
+│   │   │   ├── MoAlgorithmWithUndo.h
+│   │   │   ├── MoAlgorithmWithUpdates.h
+│   │   │   ├── TreeMoAlgorithm.h
+│   │   │   └── TreeMoAlgorithmWithUpdates.h
+│   │   ├── OrderedSet.h
+│   │   ├── PersistentArray.h
+│   │   ├── PersistentSegTree.h
+│   │   ├── RangeSet.h
+│   │   ├── RMQ.h
+│   │   ├── SegmentTreeBeats.cpp
+│   │   ├── SegTree2D.h
+│   │   ├── SegTree.h
+│   │   ├── splay_tree.h
+│   │   ├── STL
+│   │   │   ├── order_statistic.cpp
+│   │   │   ├── pbds_faster_map.h
+│   │   │   ├── rope.cpp
+│   │   │   └── unordered_map_pair.h
+│   │   ├── test
+│   │   │   ├── aizu_dsl_1_a_dsu.test.cpp
+│   │   │   ├── aizu_dsl_1_b_dsu_weighted.test.cpp
+│   │   │   ├── aizu_dsl_2_a_segment_tree_rmq_update.test.cpp
+│   │   │   ├── aizu_dsl_2_b_fenwick_aizu.test.cpp
+│   │   │   ├── aizu_dsl_2_b_segment_tree_sum.test.cpp
+│   │   │   ├── aizu_dsl_2_d_rangeset.test.cpp
+│   │   │   ├── aizu_dsl_2_d_segment_tree_rangeset.test.cpp
+│   │   │   ├── aizu_dsl_2_e_segment_tree_rangeadd.test.cpp
+│   │   │   ├── aizu_dsl_2_f_segment_tree_rangesetmin.test.cpp
+│   │   │   ├── aizu_dsl_2_g_segment_tree_rangeaddsum.test.cpp
+│   │   │   ├── aizu_dsl_2_h_segment_tree_rangeaddmin.test.cpp
+│   │   │   ├── aizu_dsl_2_i_segment_tree_rangesetsum.test.cpp
+│   │   │   ├── aizu_dsl_4_a_range_set.test.cpp
+│   │   │   ├── aizu_grl_5_c_hld_lca.test.cpp
+│   │   │   ├── aizu_grl_5_c_lca.test.cpp
+│   │   │   ├── aizu_grl_5_d_hld_edge.test.cpp
+│   │   │   ├── aizu_grl_5_e_hld_edge.test.cpp
+│   │   │   ├── area_of_union_of_rectangles.test.cpp
+│   │   │   ├── binary_trie.test.cpp
+│   │   │   ├── dsu.test.cpp
+│   │   │   ├── fenwick_2d_pointaddrectsum.test.cpp
+│   │   │   ├── fenwick_2d_rectsum.test.cpp
+│   │   │   ├── fenwick_pointaddrangesum.test.cpp
+│   │   │   ├── fenwick.test.cpp
+│   │   │   ├── .gitignore
+│   │   │   ├── hld_lca.test.cpp
+│   │   │   ├── hld_vertexaddpathsum.test.cpp
+│   │   │   ├── hld_vertexaddsubtreesum.test.cpp
+│   │   │   ├── hld_vertexsetpathcomposite.test.cpp
+│   │   │   ├── lca.test.cpp
+│   │   │   ├── li_chao_seg_tree_lineaddgetmin.test.cpp
+│   │   │   ├── li_chao_seg_tree_segaddgetmin.test.cpp
+│   │   │   ├── link_cut_tree_addpathsum.test.cpp
+│   │   │   ├── link_cut_tree_vertexaddsubtreesum.test.cpp
+│   │   │   ├── link_cut_tree_vertexsetpathcomposite.test.cpp
+│   │   │   ├── mo_algorithm.test.cpp
+│   │   │   ├── mo_algorithm_with_undo.test.cpp
+│   │   │   ├── persistent_dsu.test.cpp
+│   │   │   ├── persistent_fenwick_tree_rmq.test.cpp
+│   │   │   ├── rmq.test.cpp
+│   │   │   ├── segment_tree_2d_pointaddrectsum.test.cpp
+│   │   │   ├── segment_tree_pointaddrangesum.test.cpp
+│   │   │   ├── segment_tree_pointsetrangecomposite.test.cpp
+│   │   │   ├── segment_tree_rangeaffinepointget.test.cpp
+│   │   │   ├── segment_tree_rangeaffinerangesum.test.cpp
+│   │   │   ├── segment_tree_staticrmq.test.cpp
+│   │   │   ├── splay_tree.test.cpp
+│   │   │   ├── wavelet_matrix_rangekthsmallest.test.cpp
+│   │   │   ├── wavelet_matrix_staticrangefreq.test.cpp
+│   │   │   ├── yosupo_hld_kth_vertex_on_path.test.cpp
+│   │   │   ├── yosupo_rangereversesum_splay.test.cpp
+│   │   │   └── yukicoder_674_range_set.test.cpp
+│   │   └── WaveletMatrix.h
+│   ├── debug.h
+│   ├── DP
+│   │   ├── cnt_distinct_subseq.h
+│   │   ├── coin_exchange.h
+│   │   ├── count_inversions.h
+│   │   ├── edit_distance.h
+│   │   ├── .gitignore
+│   │   ├── knapsack.h
+│   │   ├── lis.h
+│   │   ├── optimizations
+│   │   │   ├── convex_hull_2.h
+│   │   │   ├── convex_hull.h
+│   │   │   ├── divide_conquer.cpp
+│   │   │   ├── dynamic_hull.h
+│   │   │   └── knuth.cpp
+│   │   ├── reroot_tree_dp.cpp
+│   │   └── tests
+│   │       ├── aizu_alds1_5_d_count_inversions.test.cpp
+│   │       ├── aizu_dpl_1_d_lis.test.cpp
+│   │       ├── dynamic_hull_lineaddgetmin.test.cpp
+│   │       ├── yosupo_cnt_distinct_subseq.test.cpp
+│   │       └── yosupo_lis.test.cpp
+│   ├── .DS_Store
+│   ├── Geometry
+│   │   ├── 3d.h
+│   │   ├── basic.h
+│   │   ├── circle.h
+│   │   ├── closest_pair.h
+│   │   ├── .gitignore
+│   │   ├── n_segment_intersects.h
+│   │   ├── polygon.h
+│   │   ├── polygon_region.h
+│   │   ├── RectInRect.h
+│   │   ├── segment_union.h
+│   │   ├── simple_polygon_check.h
+│   │   ├── smallestEnclosingCircle.h
+│   │   ├── soddy_circles.txt
+│   │   ├── spherical.h
+│   │   ├── tests
+│   │   │   ├── aizu_cgl_1_a_basic_projection.test.cpp
+│   │   │   ├── aizu_cgl_1_b_basic_reflection.test.cpp
+│   │   │   ├── aizu_cgl_1_c_basic_ccw.test.cpp
+│   │   │   ├── aizu_cgl_2_a_basic_line.test.cpp
+│   │   │   ├── aizu_cgl_2_b_basic_segment_intersect.test.cpp
+│   │   │   ├── aizu_cgl_2_c_basic_line_intersection.test.cpp
+│   │   │   ├── aizu_cgl_2_d_basic_segment_distance.test.cpp
+│   │   │   ├── aizu_cgl_3_a_polygon_area.test.cpp
+│   │   │   ├── aizu_cgl_3_b_polygon_is_convex.test.cpp
+│   │   │   ├── aizu_cgl_3_c_polygon_in_polygon.test.cpp
+│   │   │   ├── aizu_cgl_4_a_polygon_convex_hull.test.cpp
+│   │   │   ├── aizu_cgl_4_b_polygon_convex_diameter.test.cpp
+│   │   │   ├── aizu_cgl_4_c_polygon_convex_cut.test.cpp
+│   │   │   ├── aizu_cgl_5_a_closest_pair.test.cpp
+│   │   │   ├── aizu_cgl_7_a_cicle_tangents.test.cpp
+│   │   │   ├── aizu_cgl_7_d_circle_line_intersection.test.cpp
+│   │   │   ├── aizu_cgl_7_e_circle_circle_intersection.test.cpp
+│   │   │   ├── aizu_cgl_7_f_circle_tangent_points.test.cpp
+│   │   │   ├── aizu_cgl_7_g_circle_circle_tangent_points.test.cpp
+│   │   │   ├── aizu_cgl_7_i_circle_common_area.test.cpp
+│   │   │   ├── polygon_in_convex.test.cpp
+│   │   │   ├── z_basic_ccw.test.cpp
+│   │   │   ├── z_basic_segment_intersect.test.cpp
+│   │   │   ├── z_polygon_area.test.cpp
+│   │   │   ├── z_polygon_convexhull.test.cpp
+│   │   │   └── z_polygon_is_convex.test.cpp
+│   │   └── voronoi.cpp
+│   ├── .git
+│   │   ├── branches
+│   │   ├── config
+│   │   ├── description
+│   │   ├── HEAD
+│   │   ├── hooks
+│   │   │   ├── applypatch-msg.sample
+│   │   │   ├── commit-msg.sample
+│   │   │   ├── fsmonitor-watchman.sample
+│   │   │   ├── post-update.sample
+│   │   │   ├── pre-applypatch.sample
+│   │   │   ├── pre-commit.sample
+│   │   │   ├── pre-merge-commit.sample
+│   │   │   ├── prepare-commit-msg.sample
+│   │   │   ├── pre-push.sample
+│   │   │   ├── pre-rebase.sample
+│   │   │   ├── pre-receive.sample
+│   │   │   ├── push-to-checkout.sample
+│   │   │   ├── sendemail-validate.sample
+│   │   │   └── update.sample
+│   │   ├── index
+│   │   ├── info
+│   │   │   └── exclude
+│   │   ├── logs
+│   │   │   ├── HEAD
+│   │   │   └── refs
+│   │   │       ├── heads
+│   │   │       │   └── master
+│   │   │       └── remotes
+│   │   │           └── origin
+│   │   │               └── HEAD
+│   │   ├── objects
+│   │   │   ├── info
+│   │   │   └── pack
+│   │   │       ├── pack-b9e06f1b8f1470e4d0a4e8ea92ec9602abf90f52.idx
+│   │   │       ├── pack-b9e06f1b8f1470e4d0a4e8ea92ec9602abf90f52.pack
+│   │   │       └── pack-b9e06f1b8f1470e4d0a4e8ea92ec9602abf90f52.rev
+│   │   ├── packed-refs
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── master
+│   │       ├── remotes
+│   │       │   └── origin
+│   │       │       └── HEAD
+│   │       └── tags
+│   ├── .github
+│   │   └── workflows
+│   │       └── verify.yml
+│   ├── .gitignore
+│   ├── Graph
+│   │   ├── 2sat.h
+│   │   ├── bfs.h
+│   │   ├── bfs_using_map.h
+│   │   ├── bipartite_coloring.h
+│   │   ├── bipartite_edge_coloring.h
+│   │   ├── DfsTree
+│   │   │   ├── BiconnectedComponent.h
+│   │   │   ├── BridgeArticulation.h
+│   │   │   ├── .gitignore
+│   │   │   └── StronglyConnected.h
+│   │   ├── dijkstra.h
+│   │   ├── DirectedMST.h
+│   │   ├── find_triangles.h
+│   │   ├── floyd.h
+│   │   ├── ford_bellman.h
+│   │   ├── Matching
+│   │   │   ├── BipartiteMatching.h
+│   │   │   ├── GeneralMatching.h
+│   │   │   ├── .gitignore
+│   │   │   ├── HungarianLMH.h
+│   │   │   ├── Hungarian_short.h
+│   │   │   └── StableMarriage.h
+│   │   ├── MaxClique.h
+│   │   ├── MaxFlow
+│   │   │   ├── .gitignore
+│   │   │   ├── GomoryHu.h
+│   │   │   ├── MaxClosure.txt
+│   │   │   ├── MaxFlowDinic.h
+│   │   │   ├── MaxFlowDinicTrace.h
+│   │   │   ├── MaxFlowHLPP.h
+│   │   │   ├── MaxFlowLMH.h
+│   │   │   ├── MaxFlowPR.h
+│   │   │   ├── MinCostMaxFlowPR.h
+│   │   │   ├── MinCostMaxFlowSPFA.h
+│   │   │   ├── MinimumCut.h
+│   │   │   └── upper_lower.txt
+│   │   ├── Misc
+│   │   │   ├── EulerPathDirected.h
+│   │   │   └── EulerPath.h
+│   │   ├── mst.h
+│   │   ├── tests
+│   │   │   ├── aizu_alds1_11_c_bfs.test.cpp
+│   │   │   ├── aizu_grl_1_a_dijkstra_aizu.test.cpp
+│   │   │   ├── aizu_grl_1_c_floyd.test.cpp
+│   │   │   ├── aizu_grl_2_a_mst.test.cpp
+│   │   │   ├── aizu_grl_2_b_directed_mst.test.cpp
+│   │   │   ├── aizu_grl_3_a_articulation_points.test.cpp
+│   │   │   ├── aizu_grl_3_b_bridge.test.cpp
+│   │   │   ├── aizu_grl_3_c_strongly_connected.test.cpp
+│   │   │   ├── aizu_grl_4_a_strongly_connected_cycle_check.test.cpp
+│   │   │   ├── aizu_grl_5_a_tree_diameter.test.cpp
+│   │   │   ├── aizu_grl_6_a_maxflow_dinic.test.cpp
+│   │   │   ├── aizu_grl_6_a_maxflow_hlpp.test.cpp
+│   │   │   ├── aizu_grl_6_a_maxflow_pr.test.cpp
+│   │   │   ├── aizu_grl_6_b_mincost_maxflow_spfa.test.cpp
+│   │   │   ├── aizu_grl_6_b_mincost_maxflow.test.cpp
+│   │   │   ├── aizu_grl_7_a_matching_bipartite.test.cpp
+│   │   │   ├── bipartite_coloring.test.cpp
+│   │   │   ├── bridge_biconnected.test.cpp
+│   │   │   ├── clique_maxindependentset.test.cpp
+│   │   │   ├── dijkstra.test.cpp
+│   │   │   ├── directed_mst.test.cpp
+│   │   │   ├── matching_bipartite.test.cpp
+│   │   │   ├── matching_bipartite_weighted_2.test.cpp
+│   │   │   ├── matching_bipartite_weighted.test.cpp
+│   │   │   ├── matching_general.test.cpp
+│   │   │   ├── strongly_connected.test.cpp
+│   │   │   ├── tree_diameter.test.cpp
+│   │   │   ├── triangles.test.cpp
+│   │   │   ├── two_sat.test.cpp
+│   │   │   └── yosupo_mst.test.cpp
+│   │   ├── topo_sort.h
+│   │   └── tree_diameter.h
+│   ├── Java
+│   │   ├── BigMath.java
+│   │   ├── InputReader.java
+│   │   ├── JS.java
+│   │   ├── Rational.java
+│   │   └── RegexTest.java
+│   ├── Math
+│   │   ├── bigint.h
+│   │   ├── Fraction.h
+│   │   ├── Linear
+│   │   │   ├── duality.png
+│   │   │   ├── GaussianBinary.h
+│   │   │   └── Gaussian.h
+│   │   ├── LinearRecurrence_BerlekampMassey.h
+│   │   ├── Matrix.h
+│   │   ├── modint.h
+│   │   ├── modulo.h
+│   │   ├── multiplicative_function.h
+│   │   ├── multiplicative_functions_linear.h
+│   │   ├── nim_product.h
+│   │   ├── NumberTheory
+│   │   │   ├── ChineseRemainder.h
+│   │   │   ├── cnt_divisors.h
+│   │   │   ├── congruence.h
+│   │   │   ├── CRT_chemthan.h
+│   │   │   ├── ExtendedEuclid.h
+│   │   │   ├── FactorialMod.h
+│   │   │   ├── factorize_brent.h
+│   │   │   ├── Pollard_factorize.h
+│   │   │   ├── PrimitiveRoot.h
+│   │   │   ├── SqrtMod.h
+│   │   │   └── x_k_a.h
+│   │   ├── Polynomial
+│   │   │   ├── FFT.h
+│   │   │   ├── FormalPowerSeries.h
+│   │   │   ├── Karatsuba.h
+│   │   │   ├── NTT_chemthan.h
+│   │   │   ├── NTT.h
+│   │   │   ├── PolynomialValues.h
+│   │   │   └── xorFFT.h
+│   │   ├── Prime
+│   │   │   ├── EulerPhi.h
+│   │   │   ├── PrimePi.h
+│   │   │   ├── RabinMiller32.h
+│   │   │   ├── RabinMiller.h
+│   │   │   ├── SegmentedSieve.h
+│   │   │   ├── SieveFast.h
+│   │   │   └── Sieve.h
+│   │   ├── Pure
+│   │   │   ├── Cubic.h
+│   │   │   ├── farey.h
+│   │   │   ├── fibo.h
+│   │   │   ├── lagrange.h
+│   │   │   ├── moebius.txt
+│   │   │   ├── n_gonal.txt
+│   │   │   ├── pell_equation.h
+│   │   │   └── PythagoreTriple.h
+│   │   ├── Simplex.h
+│   │   ├── SumDiv_SumMod.h
+│   │   └── tests
+│   │       ├── aizu_ntl_1_a_factorize.test.cpp
+│   │       ├── aizu_ntl_1_b_modulo_pow.test.cpp
+│   │       ├── aizu_ntl_1_d_euler_phi.test.cpp
+│   │       ├── aizu_ntl_1_e_extended_euclid.test.cpp
+│   │       ├── aizu_ntl_2_a_bigint_add.test.cpp
+│   │       ├── aizu_ntl_2_b_bigint_sub.test.cpp
+│   │       ├── aizu_ntl_2_c_bigint_mul_karatsuba.test.cpp
+│   │       ├── aizu_ntl_2_c_bigint_mul.test.cpp
+│   │       ├── aizu_ntl_2_d_bigint_div.test.cpp
+│   │       ├── aizu_ntl_2_e_bigint_mod.test.cpp
+│   │       ├── aizu_ntl_2_f_bigint_mul_fft.test.cpp
+│   │       ├── berlekamp_massey.test.cpp
+│   │       ├── cnt_divisors_stress.test.cpp
+│   │       ├── convolution_and.test.cpp
+│   │       ├── convolution_xor.test.cpp
+│   │       ├── euler_phi_stress.test.cpp
+│   │       ├── factorize.test.cpp
+│   │       ├── formal_power_series_multiply_any_mod.test.cpp
+│   │       ├── formal_power_series_multiply.test.cpp
+│   │       ├── .gitignore
+│   │       ├── is_prime_yukicoder.test.cpp
+│   │       ├── matrix_det.test.cpp
+│   │       ├── matrix_inverse.test.cpp
+│   │       ├── matrix_mult.test.cpp
+│   │       ├── nimber.test.cpp
+│   │       ├── ntt_any_mod.test.cpp
+│   │       ├── ntt_chemthan_any_mod_2.test.cpp
+│   │       ├── ntt_chemthan_any_mod.test.cpp
+│   │       ├── ntt_chemthan.test.cpp
+│   │       ├── ntt.test.cpp
+│   │       ├── prime_pi.test.cpp
+│   │       ├── rabin_miller_32_stress.test.cpp
+│   │       ├── sieve_fast.test.cpp
+│   │       ├── sieve.test.cpp
+│   │       ├── smallest_prime_factor_stress.test.cpp
+│   │       ├── sqrt_mod.test.cpp
+│   │       ├── sumdiv.test.cpp
+│   │       ├── yosupo_bigint_add.test.cpp
+│   │       └── yosupo_primality_rabin_miller.test.cpp
+│   ├── Misc
+│   │   ├── bitmask_utils.h
+│   │   ├── board_utils.h
+│   │   ├── compress.h
+│   │   ├── container_pipe_utils.h
+│   │   ├── Die.cpp
+│   │   ├── Die.h
+│   │   ├── input_utils.h
+│   │   ├── int128.h
+│   │   ├── Johnson.txt
+│   │   ├── KnightMove.h
+│   │   ├── left_nearest_smaller.h
+│   │   ├── local_search.cpp
+│   │   ├── magic.cpp
+│   │   ├── mink.h
+│   │   ├── number_utils.h
+│   │   ├── radix_sort_32bit.h
+│   │   ├── Rubik.h
+│   │   ├── tests
+│   │   │   ├── aizu_dpl_3_b_largest_01_rectangle.test.cpp
+│   │   │   ├── aizu_dpl_3_c_largest_histogram.test.cpp
+│   │   │   ├── pipe_utils.test.cpp
+│   │   │   └── yosupo_int128.test.cpp
+│   │   ├── two_pointers.h
+│   │   └── vec_utils.h
+│   ├── ML
+│   │   └── lightbgm_example.py
+│   ├── README.md
+│   ├── stack_increase.cpp
+│   ├── String
+│   │   ├── AhoCorasick.h
+│   │   ├── .gitignore
+│   │   ├── hash.h
+│   │   ├── kmp.h
+│   │   ├── lyndon.cpp
+│   │   ├── lyndon.h
+│   │   ├── maine_lorentz.h
+│   │   ├── manacher.h
+│   │   ├── minmove.cpp
+│   │   ├── minmove.h
+│   │   ├── PalindromeTree_eertree.cpp
+│   │   ├── SuffixArray.h
+│   │   ├── suffix_automaton.h
+│   │   ├── tests
+│   │   │   ├── aizu_alds_14_b_string_hash.test.cpp
+│   │   │   ├── lcp.test.cpp
+│   │   │   ├── manacher.test.cpp
+│   │   │   ├── suffix_array_queries.test.cpp
+│   │   │   ├── suffix_array.test.cpp
+│   │   │   ├── yukicoder_1408_string_hash_lcp.test.cpp
+│   │   │   ├── zfunc_hash.test.cpp
+│   │   │   └── zfunc.test.cpp
+│   │   ├── trie.h
+│   │   └── zfunc.h
+│   ├── template.h
+│   ├── .verify-helper
+│   │   ├── config.toml
+│   │   ├── docs
+│   │   │   └── _config.yml
+│   │   └── timestamps.remote.json
+│   └── vimrc
+├── javascript-algorithms
+│   ├── assets
+│   │   └── big-o-graph.png
+│   ├── .babelrc
+│   ├── BACKERS.md
+│   ├── CODE_OF_CONDUCT.md
+│   ├── CONTRIBUTING.md
+│   ├── .editorconfig
+│   ├── .eslintrc
+│   ├── .git
+│   │   ├── branches
+│   │   ├── config
+│   │   ├── description
+│   │   ├── HEAD
+│   │   ├── hooks
+│   │   │   ├── applypatch-msg.sample
+│   │   │   ├── commit-msg.sample
+│   │   │   ├── fsmonitor-watchman.sample
+│   │   │   ├── post-update.sample
+│   │   │   ├── pre-applypatch.sample
+│   │   │   ├── pre-commit.sample
+│   │   │   ├── pre-merge-commit.sample
+│   │   │   ├── prepare-commit-msg.sample
+│   │   │   ├── pre-push.sample
+│   │   │   ├── pre-rebase.sample
+│   │   │   ├── pre-receive.sample
+│   │   │   ├── push-to-checkout.sample
+│   │   │   ├── sendemail-validate.sample
+│   │   │   └── update.sample
+│   │   ├── index
+│   │   ├── info
+│   │   │   └── exclude
+│   │   ├── logs
+│   │   │   ├── HEAD
+│   │   │   └── refs
+│   │   │       ├── heads
+│   │   │       │   └── master
+│   │   │       └── remotes
+│   │   │           └── origin
+│   │   │               └── HEAD
+│   │   ├── objects
+│   │   │   ├── info
+│   │   │   └── pack
+│   │   │       ├── pack-c3c7a408fcf2a4019cf6d06c970f9d73b15abd13.idx
+│   │   │       ├── pack-c3c7a408fcf2a4019cf6d06c970f9d73b15abd13.pack
+│   │   │       └── pack-c3c7a408fcf2a4019cf6d06c970f9d73b15abd13.rev
+│   │   ├── packed-refs
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── master
+│   │       ├── remotes
+│   │       │   └── origin
+│   │       │       └── HEAD
+│   │       └── tags
+│   ├── .github
+│   │   ├── FUNDING.yml
+│   │   └── workflows
+│   │       └── CI.yml
+│   ├── .gitignore
+│   ├── .husky
+│   │   ├── .gitignore
+│   │   └── pre-commit
+│   ├── jest.config.js
+│   ├── LICENSE
+│   ├── .npmrc
+│   ├── .nvmrc
+│   ├── package.json
+│   ├── package-lock.json
+│   ├── README.ar-AR.md
+│   ├── README.de-DE.md
+│   ├── README.es-ES.md
+│   ├── README.fr-FR.md
+│   ├── README.he-IL.md
+│   ├── README.id-ID.md
+│   ├── README.it-IT.md
+│   ├── README.ja-JP.md
+│   ├── README.ko-KR.md
+│   ├── README.md
+│   ├── README.pl-PL.md
+│   ├── README.pt-BR.md
+│   ├── README.ru-RU.md
+│   ├── README.tr-TR.md
+│   ├── README.uk-UA.md
+│   ├── README.uz-UZ.md
+│   ├── README.vi-VN.md
+│   ├── README.zh-CN.md
+│   ├── README.zh-TW.md
+│   └── src
+│       ├── algorithms
+│       │   ├── cryptography
+│       │   │   ├── caesar-cipher
+│       │   │   │   ├── caesarCipher.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.ru-RU.md
+│       │   │   │   └── __test__
+│       │   │   │       └── caesarCipher.test.js
+│       │   │   ├── hill-cipher
+│       │   │   │   ├── hillCipher.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── _test_
+│       │   │   │       └── hillCipher.test.js
+│       │   │   ├── polynomial-hash
+│       │   │   │   ├── PolynomialHash.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── SimplePolynomialHash.js
+│       │   │   │   └── __test__
+│       │   │   │       ├── PolynomialHash.test.js
+│       │   │   │       └── SimplePolynomialHash.test.js
+│       │   │   └── rail-fence-cipher
+│       │   │       ├── railFenceCipher.js
+│       │   │       ├── README.md
+│       │   │       └── __test__
+│       │   │           └── railFenceCipher.test.js
+│       │   ├── graph
+│       │   │   ├── articulation-points
+│       │   │   │   ├── articulationPoints.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── articulationPoints.test.js
+│       │   │   ├── bellman-ford
+│       │   │   │   ├── bellmanFord.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── bellmanFord.test.js
+│       │   │   ├── breadth-first-search
+│       │   │   │   ├── breadthFirstSearch.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── breadthFirstSearch.test.js
+│       │   │   ├── bridges
+│       │   │   │   ├── graphBridges.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── graphBridges.test.js
+│       │   │   ├── depth-first-search
+│       │   │   │   ├── depthFirstSearch.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── depthFirstSearch.test.js
+│       │   │   ├── detect-cycle
+│       │   │   │   ├── detectDirectedCycle.js
+│       │   │   │   ├── detectUndirectedCycle.js
+│       │   │   │   ├── detectUndirectedCycleUsingDisjointSet.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── detectDirectedCycle.test.js
+│       │   │   │       ├── detectUndirectedCycle.test.js
+│       │   │   │       └── detectUndirectedCycleUsingDisjointSet.test.js
+│       │   │   ├── dijkstra
+│       │   │   │   ├── dijkstra.js
+│       │   │   │   ├── images
+│       │   │   │   │   ├── dijkstra-01.png
+│       │   │   │   │   ├── dijkstra-02.png
+│       │   │   │   │   ├── dijkstra-03.png
+│       │   │   │   │   ├── dijkstra-04.png
+│       │   │   │   │   ├── dijkstra-05.png
+│       │   │   │   │   ├── dijkstra-06.png
+│       │   │   │   │   ├── dijkstra-07.png
+│       │   │   │   │   ├── dijkstra-08.png
+│       │   │   │   │   ├── dijkstra-09.png
+│       │   │   │   │   ├── dijkstra-10.png
+│       │   │   │   │   ├── dijkstra-11.png
+│       │   │   │   │   ├── dijkstra-12.png
+│       │   │   │   │   ├── dijkstra-13.png
+│       │   │   │   │   ├── dijkstra-14.png
+│       │   │   │   │   ├── dijkstra-15.png
+│       │   │   │   │   └── dijkstra-16.png
+│       │   │   │   ├── README.de-DE.md
+│       │   │   │   ├── README.es-ES.md
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.he-IL.md
+│       │   │   │   ├── README.ja-JP.md
+│       │   │   │   ├── README.ko-KR.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.uk-UA.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   ├── README.zh-TW.md
+│       │   │   │   └── __test__
+│       │   │   │       └── dijkstra.test.js
+│       │   │   ├── eulerian-path
+│       │   │   │   ├── eulerianPath.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── eulerianPath.test.js
+│       │   │   ├── floyd-warshall
+│       │   │   │   ├── floydWarshall.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── floydWarshall.test.js
+│       │   │   ├── hamiltonian-cycle
+│       │   │   │   ├── hamiltonianCycle.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── hamiltonianCycle.test.js
+│       │   │   ├── kruskal
+│       │   │   │   ├── kruskal.js
+│       │   │   │   ├── README.ko-KR.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── kruskal.test.js
+│       │   │   ├── prim
+│       │   │   │   ├── prim.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── prim.test.js
+│       │   │   ├── strongly-connected-components
+│       │   │   │   ├── README.md
+│       │   │   │   ├── stronglyConnectedComponents.js
+│       │   │   │   └── __test__
+│       │   │   │       └── stronglyConnectedComponents.test.js
+│       │   │   ├── topological-sorting
+│       │   │   │   ├── README.md
+│       │   │   │   ├── __test__
+│       │   │   │   │   └── topologicalSort.test.js
+│       │   │   │   └── topologicalSort.js
+│       │   │   └── travelling-salesman
+│       │   │       ├── bfTravellingSalesman.js
+│       │   │       ├── README.md
+│       │   │       └── __test__
+│       │   │           └── bfTravellingSalesman.test.js
+│       │   ├── image-processing
+│       │   │   ├── seam-carving
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.ru-RU.md
+│       │   │   │   ├── resizeImageWidth.js
+│       │   │   │   └── __tests__
+│       │   │   │       ├── resizeImageWidth.node.js
+│       │   │   │       ├── test-image-after.png
+│       │   │   │       └── test-image-before.png
+│       │   │   └── utils
+│       │   │       └── imageData.js
+│       │   ├── linked-list
+│       │   │   ├── reverse-traversal
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   ├── reverseTraversal.js
+│       │   │   │   └── __test__
+│       │   │   │       └── reverseTraversal.test.js
+│       │   │   └── traversal
+│       │   │       ├── README.md
+│       │   │       ├── README.pt-BR.md
+│       │   │       ├── README.ru-RU.md
+│       │   │       ├── README.zh-CN.md
+│       │   │       ├── __test__
+│       │   │       │   └── traversal.test.js
+│       │   │       └── traversal.js
+│       │   ├── math
+│       │   │   ├── binary-floating-point
+│       │   │   │   ├── bitsToFloat.js
+│       │   │   │   ├── floatAsBinaryString.js
+│       │   │   │   ├── images
+│       │   │   │   │   ├── 02-half-precision-floating-point-number-explained.png
+│       │   │   │   │   └── 03-scientific-notation.png
+│       │   │   │   ├── README.md
+│       │   │   │   ├── testCases.js
+│       │   │   │   └── __tests__
+│       │   │   │       ├── bitsToFloat.test.js
+│       │   │   │       └── floatAsBinaryString.test.js
+│       │   │   ├── bits
+│       │   │   │   ├── bitLength.js
+│       │   │   │   ├── bitsDiff.js
+│       │   │   │   ├── clearBit.js
+│       │   │   │   ├── countSetBits.js
+│       │   │   │   ├── divideByTwo.js
+│       │   │   │   ├── fullAdder.js
+│       │   │   │   ├── getBit.js
+│       │   │   │   ├── isEven.js
+│       │   │   │   ├── isPositive.js
+│       │   │   │   ├── isPowerOfTwo.js
+│       │   │   │   ├── multiplyByTwo.js
+│       │   │   │   ├── multiply.js
+│       │   │   │   ├── multiplyUnsigned.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   ├── setBit.js
+│       │   │   │   ├── switchSign.js
+│       │   │   │   ├── __test__
+│       │   │   │   │   ├── bitLength.test.js
+│       │   │   │   │   ├── bitsDiff.test.js
+│       │   │   │   │   ├── clearBit.test.js
+│       │   │   │   │   ├── countSetBits.test.js
+│       │   │   │   │   ├── divideByTwo.test.js
+│       │   │   │   │   ├── fullAdder.test.js
+│       │   │   │   │   ├── getBit.test.js
+│       │   │   │   │   ├── isEven.test.js
+│       │   │   │   │   ├── isPositive.test.js
+│       │   │   │   │   ├── isPowerOfTwo.test.js
+│       │   │   │   │   ├── multiplyByTwo.test.js
+│       │   │   │   │   ├── multiply.test.js
+│       │   │   │   │   ├── multiplyUnsigned.test.js
+│       │   │   │   │   ├── setBit.test.js
+│       │   │   │   │   ├── switchSign.test.js
+│       │   │   │   │   └── updateBit.test.js
+│       │   │   │   └── updateBit.js
+│       │   │   ├── complex-number
+│       │   │   │   ├── ComplexNumber.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── ComplexNumber.test.js
+│       │   │   ├── euclidean-algorithm
+│       │   │   │   ├── euclideanAlgorithmIterative.js
+│       │   │   │   ├── euclideanAlgorithm.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── euclideanAlgorithmIterative.test.js
+│       │   │   │       └── euclideanAlgorithm.test.js
+│       │   │   ├── euclidean-distance
+│       │   │   │   ├── euclideanDistance.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __tests__
+│       │   │   │       └── euclideanDistance.test.js
+│       │   │   ├── factorial
+│       │   │   │   ├── factorial.js
+│       │   │   │   ├── factorialRecursive.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.ka-GE.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.tr-TR.md
+│       │   │   │   ├── README.uk-UA.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── factorialRecursive.test.js
+│       │   │   │       └── factorial.test.js
+│       │   │   ├── fast-powering
+│       │   │   │   ├── fastPowering.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── fastPowering.test.js
+│       │   │   ├── fibonacci
+│       │   │   │   ├── fibonacci.js
+│       │   │   │   ├── fibonacciNthClosedForm.js
+│       │   │   │   ├── fibonacciNth.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.ka-GE.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── fibonacciNthClosedForm.test.js
+│       │   │   │       ├── fibonacciNth.test.js
+│       │   │   │       └── fibonacci.test.js
+│       │   │   ├── fourier-transform
+│       │   │   │   ├── discreteFourierTransform.js
+│       │   │   │   ├── fastFourierTransform.js
+│       │   │   │   ├── inverseDiscreteFourierTransform.js
+│       │   │   │   ├── README.fr-FR.md
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── discreteFourierTransform.test.js
+│       │   │   │       ├── fastFourierTransform.test.js
+│       │   │   │       ├── FourierTester.js
+│       │   │   │       └── inverseDiscreteFourierTransform.test.js
+│       │   │   ├── horner-method
+│       │   │   │   ├── classicPolynome.js
+│       │   │   │   ├── hornerMethod.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── classicPolynome.test.js
+│       │   │   │       └── hornerMethod.test.js
+│       │   │   ├── integer-partition
+│       │   │   │   ├── integerPartition.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── integerPartition.test.js
+│       │   │   ├── is-power-of-two
+│       │   │   │   ├── isPowerOfTwoBitwise.js
+│       │   │   │   ├── isPowerOfTwo.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── isPowerOfTwoBitwise.test.js
+│       │   │   │       └── isPowerOfTwo.test.js
+│       │   │   ├── least-common-multiple
+│       │   │   │   ├── leastCommonMultiple.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── leastCommonMultiple.test.js
+│       │   │   ├── liu-hui
+│       │   │   │   ├── liuHui.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── liuHui.test.js
+│       │   │   ├── matrix
+│       │   │   │   ├── Matrix.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __tests__
+│       │   │   │       └── Matrix.test.js
+│       │   │   ├── pascal-triangle
+│       │   │   │   ├── pascalTriangle.js
+│       │   │   │   ├── pascalTriangleRecursive.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── pascalTriangleRecursive.test.js
+│       │   │   │       └── pascalTriangle.test.js
+│       │   │   ├── primality-test
+│       │   │   │   ├── README.md
+│       │   │   │   ├── __test__
+│       │   │   │   │   └── trialDivision.test.js
+│       │   │   │   └── trialDivision.js
+│       │   │   ├── prime-factors
+│       │   │   │   ├── primeFactors.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   └── __test__
+│       │   │   │       └── primeFactors.test.js
+│       │   │   ├── radian
+│       │   │   │   ├── degreeToRadian.js
+│       │   │   │   ├── radianToDegree.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── degreeToRadian.test.js
+│       │   │   │       └── radianToDegree.test.js
+│       │   │   ├── sieve-of-eratosthenes
+│       │   │   │   ├── README.md
+│       │   │   │   ├── sieveOfEratosthenes.js
+│       │   │   │   └── __test__
+│       │   │   │       └── sieveOfEratosthenes.test.js
+│       │   │   └── square-root
+│       │   │       ├── README.md
+│       │   │       ├── squareRoot.js
+│       │   │       └── __test__
+│       │   │           └── squareRoot.test.js
+│       │   ├── ml
+│       │   │   ├── k-means
+│       │   │   │   ├── kMeans.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── kMeans.test.js
+│       │   │   └── knn
+│       │   │       ├── kNN.js
+│       │   │       ├── README.md
+│       │   │       ├── README.pt-BR.md
+│       │   │       └── __test__
+│       │   │           └── knn.test.js
+│       │   ├── search
+│       │   │   ├── binary-search
+│       │   │   │   ├── binarySearch.js
+│       │   │   │   ├── README.es-ES.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── binarySearch.test.js
+│       │   │   ├── interpolation-search
+│       │   │   │   ├── interpolationSearch.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── interpolationSearch.test.js
+│       │   │   ├── jump-search
+│       │   │   │   ├── jumpSearch.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── jumpSearch.test.js
+│       │   │   └── linear-search
+│       │   │       ├── linearSearch.js
+│       │   │       ├── README.md
+│       │   │       ├── README.pt-BR.md
+│       │   │       └── __test__
+│       │   │           └── linearSearch.test.js
+│       │   ├── sets
+│       │   │   ├── cartesian-product
+│       │   │   │   ├── cartesianProduct.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── cartesianProduct.test.js
+│       │   │   ├── combinations
+│       │   │   │   ├── combineWithoutRepetitions.js
+│       │   │   │   ├── combineWithRepetitions.js
+│       │   │   │   ├── images
+│       │   │   │   │   ├── combinations-overview.jpg
+│       │   │   │   │   ├── combinations-without-repetitions.jpg
+│       │   │   │   │   ├── combinations-with-repetitions.jpg
+│       │   │   │   │   └── overview.png
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── combineWithoutRepetitions.test.js
+│       │   │   │       └── combineWithRepetitions.test.js
+│       │   │   ├── combination-sum
+│       │   │   │   ├── combinationSum.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── combinationSum.test.js
+│       │   │   ├── fisher-yates
+│       │   │   │   ├── fisherYates.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── fisherYates.test.js
+│       │   │   ├── knapsack-problem
+│       │   │   │   ├── KnapsackItem.js
+│       │   │   │   ├── Knapsack.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── KnapsackItem.test.js
+│       │   │   │       └── Knapsack.test.js
+│       │   │   ├── longest-common-subsequence
+│       │   │   │   ├── longestCommonSubsequence.js
+│       │   │   │   ├── longestCommonSubsequenceRecursive.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── longestCommonSubsequenceRecursive.test.js
+│       │   │   │       └── longestCommonSubsequence.test.js
+│       │   │   ├── longest-increasing-subsequence
+│       │   │   │   ├── dpLongestIncreasingSubsequence.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── dpLongestIncreasingSubsequence.test.js
+│       │   │   ├── maximum-subarray
+│       │   │   │   ├── bfMaximumSubarray.js
+│       │   │   │   ├── dcMaximumSubarraySum.js
+│       │   │   │   ├── dpMaximumSubarray.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── bfMaximumSubarray.test.js
+│       │   │   │       ├── dcMaximumSubarraySum.test.js
+│       │   │   │       └── dpMaximumSubarray.test.js
+│       │   │   ├── permutations
+│       │   │   │   ├── images
+│       │   │   │   │   ├── overview.png
+│       │   │   │   │   ├── permutations-overview.jpeg
+│       │   │   │   │   ├── permutations-without-repetitions.jpg
+│       │   │   │   │   └── permutations-with-repetitions.jpg
+│       │   │   │   ├── permutateWithoutRepetitions.js
+│       │   │   │   ├── permutateWithRepetitions.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── permutateWithoutRepetitions.test.js
+│       │   │   │       └── permutateWithRepetitions.test.js
+│       │   │   ├── power-set
+│       │   │   │   ├── btPowerSet.js
+│       │   │   │   ├── bwPowerSet.js
+│       │   │   │   ├── caPowerSet.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── btPowerSet.test.js
+│       │   │   │       ├── bwPowerSet.test.js
+│       │   │   │       └── caPowerSet.test.js
+│       │   │   └── shortest-common-supersequence
+│       │   │       ├── README.md
+│       │   │       ├── shortestCommonSupersequence.js
+│       │   │       └── __test__
+│       │   │           └── shortestCommonSupersequence.test.js
+│       │   ├── sorting
+│       │   │   ├── bubble-sort
+│       │   │   │   ├── BubbleSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── BubbleSort.test.js
+│       │   │   ├── bucket-sort
+│       │   │   │   ├── BucketSort.js
+│       │   │   │   ├── images
+│       │   │   │   │   ├── bucket_sort_1.png
+│       │   │   │   │   └── bucket_sort_2.png
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── BucketSort.test.js
+│       │   │   ├── counting-sort
+│       │   │   │   ├── CountingSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-br.md
+│       │   │   │   └── __test__
+│       │   │   │       └── CountingSort.test.js
+│       │   │   ├── heap-sort
+│       │   │   │   ├── HeapSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── HeapSort.test.js
+│       │   │   ├── insertion-sort
+│       │   │   │   ├── InsertionSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── InsertionSort.test.js
+│       │   │   ├── merge-sort
+│       │   │   │   ├── MergeSort.js
+│       │   │   │   ├── README.ko-KR.md
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── MergeSort.test.js
+│       │   │   ├── quick-sort
+│       │   │   │   ├── QuickSortInPlace.js
+│       │   │   │   ├── QuickSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── README.zh-CN.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── QuickSortInPlace.test.js
+│       │   │   │       └── QuickSort.test.js
+│       │   │   ├── radix-sort
+│       │   │   │   ├── images
+│       │   │   │   │   └── radix-sort.png
+│       │   │   │   ├── RadixSort.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── RadixSort.test.js
+│       │   │   ├── selection-sort
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── SelectionSort.js
+│       │   │   │   └── __test__
+│       │   │   │       └── SelectionSort.test.js
+│       │   │   ├── shell-sort
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── ShellSort.js
+│       │   │   │   └── __test__
+│       │   │   │       └── ShellSort.test.js
+│       │   │   ├── Sort.js
+│       │   │   ├── SortTester.js
+│       │   │   └── __test__
+│       │   │       └── Sort.test.js
+│       │   ├── stack
+│       │   │   └── valid-parentheses
+│       │   │       ├── README.md
+│       │   │       ├── __test__
+│       │   │       │   └── validParentheses.test.js
+│       │   │       └── validParentheses.js
+│       │   ├── statistics
+│       │   │   └── weighted-random
+│       │   │       ├── images
+│       │   │       │   └── cover.png
+│       │   │       ├── README.md
+│       │   │       ├── __test__
+│       │   │       │   └── weightedRandom.test.js
+│       │   │       └── weightedRandom.js
+│       │   ├── string
+│       │   │   ├── hamming-distance
+│       │   │   │   ├── hammingDistance.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── hammingDistance.test.js
+│       │   │   ├── knuth-morris-pratt
+│       │   │   │   ├── knuthMorrisPratt.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── knuthMorrisPratt.test.js
+│       │   │   ├── levenshtein-distance
+│       │   │   │   ├── levenshteinDistance.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── levenshteinDistance.test.js
+│       │   │   ├── longest-common-substring
+│       │   │   │   ├── longestCommonSubstring.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── longestCommonSubstring.test.js
+│       │   │   ├── palindrome
+│       │   │   │   ├── isPalindrome.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── isPalindrome.test.js
+│       │   │   ├── rabin-karp
+│       │   │   │   ├── rabinKarp.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── rabinKarp.test.js
+│       │   │   ├── regular-expression-matching
+│       │   │   │   ├── README.md
+│       │   │   │   ├── regularExpressionMatching.js
+│       │   │   │   └── __test__
+│       │   │   │       └── regularExpressionMatching.test.js
+│       │   │   └── z-algorithm
+│       │   │       ├── README.md
+│       │   │       ├── __test__
+│       │   │       │   └── zAlgorithm.test.js
+│       │   │       └── zAlgorithm.js
+│       │   ├── tree
+│       │   │   ├── breadth-first-search
+│       │   │   │   ├── breadthFirstSearch.js
+│       │   │   │   ├── README.md
+│       │   │   │   └── __test__
+│       │   │   │       └── breadthFirstSearch.test.js
+│       │   │   └── depth-first-search
+│       │   │       ├── depthFirstSearch.js
+│       │   │       ├── README.md
+│       │   │       └── __test__
+│       │   │           └── depthFirstSearch.test.js
+│       │   └── uncategorized
+│       │       ├── best-time-to-buy-sell-stocks
+│       │       │   ├── accumulatorBestTimeToBuySellStocks.js
+│       │       │   ├── dpBestTimeToBuySellStocks.js
+│       │       │   ├── dqBestTimeToBuySellStocks.js
+│       │       │   ├── peakvalleyBestTimeToBuySellStocks.js
+│       │       │   ├── README.md
+│       │       │   └── __tests__
+│       │       │       ├── accumulatorBestTimeToBuySellStocks.test.js
+│       │       │       ├── dpBestTimeToBuySellStocks.test.js
+│       │       │       ├── dqBestTimeToBuySellStocks.test.js
+│       │       │       └── peakvalleyBestTimeToBuySellStocks.test.js
+│       │       ├── hanoi-tower
+│       │       │   ├── hanoiTower.js
+│       │       │   ├── README.md
+│       │       │   └── __test__
+│       │       │       └── hanoiTower.test.js
+│       │       ├── jump-game
+│       │       │   ├── backtrackingJumpGame.js
+│       │       │   ├── dpBottomUpJumpGame.js
+│       │       │   ├── dpTopDownJumpGame.js
+│       │       │   ├── greedyJumpGame.js
+│       │       │   ├── README.md
+│       │       │   └── __test__
+│       │       │       ├── backtrackingJumpGame.test.js
+│       │       │       ├── dpBottomUpJumpGame.test.js
+│       │       │       ├── dpTopDownJumpGame.test.js
+│       │       │       └── greedyJumpGame.test.js
+│       │       ├── knight-tour
+│       │       │   ├── knightTour.js
+│       │       │   ├── README.md
+│       │       │   └── __test__
+│       │       │       └── knightTour.test.js
+│       │       ├── n-queens
+│       │       │   ├── nQueensBitwise.js
+│       │       │   ├── nQueens.js
+│       │       │   ├── QueenPosition.js
+│       │       │   ├── README.md
+│       │       │   └── __test__
+│       │       │       ├── nQueensBitwise.test.js
+│       │       │       ├── nQueens.test.js
+│       │       │       └── QueensPosition.test.js
+│       │       ├── rain-terraces
+│       │       │   ├── bfRainTerraces.js
+│       │       │   ├── dpRainTerraces.js
+│       │       │   ├── README.md
+│       │       │   └── __test__
+│       │       │       ├── bfRainTerraces.test.js
+│       │       │       └── dpRainTerraces.test.js
+│       │       ├── recursive-staircase
+│       │       │   ├── README.md
+│       │       │   ├── recursiveStaircaseBF.js
+│       │       │   ├── recursiveStaircaseDP.js
+│       │       │   ├── recursiveStaircaseIT.js
+│       │       │   ├── recursiveStaircaseMEM.js
+│       │       │   └── __test__
+│       │       │       ├── recursiveStaircaseBF.test.js
+│       │       │       ├── recursiveStaircaseDP.test.js
+│       │       │       ├── recursiveStaircaseIT.test.js
+│       │       │       └── recursiveStaircaseMEM.test.js
+│       │       ├── square-matrix-rotation
+│       │       │   ├── README.md
+│       │       │   ├── squareMatrixRotation.js
+│       │       │   └── __test__
+│       │       │       └── squareMatrixRotation.test.js
+│       │       └── unique-paths
+│       │           ├── btUniquePaths.js
+│       │           ├── dpUniquePaths.js
+│       │           ├── README.md
+│       │           ├── __test__
+│       │           │   ├── btUniquePaths.test.js
+│       │           │   ├── dpUniquePaths.test.js
+│       │           │   └── uniquePaths.test.js
+│       │           └── uniquePaths.js
+│       ├── data-structures
+│       │   ├── bloom-filter
+│       │   │   ├── BloomFilter.js
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   └── __test__
+│       │   │       └── BloomFilter.test.js
+│       │   ├── disjoint-set
+│       │   │   ├── DisjointSetAdhoc.js
+│       │   │   ├── DisjointSetItem.js
+│       │   │   ├── DisjointSet.js
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   └── __test__
+│       │   │       ├── DisjointSetAdhoc.test.js
+│       │   │       ├── DisjointSetItem.test.js
+│       │   │       └── DisjointSet.test.js
+│       │   ├── doubly-linked-list
+│       │   │   ├── DoublyLinkedList.js
+│       │   │   ├── DoublyLinkedListNode.js
+│       │   │   ├── images
+│       │   │   │   └── doubly-linked-list.jpeg
+│       │   │   ├── README.es-ES.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       ├── DoublyLinkedListNode.test.js
+│       │   │       └── DoublyLinkedList.test.js
+│       │   ├── graph
+│       │   │   ├── GraphEdge.js
+│       │   │   ├── Graph.js
+│       │   │   ├── GraphVertex.js
+│       │   │   ├── images
+│       │   │   │   └── graph.jpeg
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       ├── GraphEdge.test.js
+│       │   │       ├── Graph.test.js
+│       │   │       └── GraphVertex.test.js
+│       │   ├── hash-table
+│       │   │   ├── HashTable.js
+│       │   │   ├── images
+│       │   │   │   ├── collision-resolution.jpeg
+│       │   │   │   └── hash-table.jpeg
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       └── HashTable.test.js
+│       │   ├── heap
+│       │   │   ├── Heap.js
+│       │   │   ├── images
+│       │   │   │   ├── array-representation.jpeg
+│       │   │   │   ├── max-heap.jpeg
+│       │   │   │   └── min-heap.jpeg
+│       │   │   ├── MaxHeapAdhoc.js
+│       │   │   ├── MaxHeap.js
+│       │   │   ├── MinHeapAdhoc.js
+│       │   │   ├── MinHeap.js
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.tr-TR.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       ├── Heap.test.js
+│       │   │       ├── MaxHeapAdhoc.test.js
+│       │   │       ├── MaxHeap.test.js
+│       │   │       ├── MinHeapAdhoc.test.js
+│       │   │       └── MinHeap.test.js
+│       │   ├── linked-list
+│       │   │   ├── images
+│       │   │   │   └── linked-list.jpeg
+│       │   │   ├── LinkedList.js
+│       │   │   ├── LinkedListNode.js
+│       │   │   ├── README.es-ES.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.tr-TR.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.vi-VN.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       ├── LinkedListNode.test.js
+│       │   │       └── LinkedList.test.js
+│       │   ├── lru-cache
+│       │   │   ├── images
+│       │   │   │   └── lru-cache.jpg
+│       │   │   ├── LRUCache.js
+│       │   │   ├── LRUCacheOnMap.js
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   └── __test__
+│       │   │       ├── LRUCacheOnMap.test.js
+│       │   │       └── LRUCache.test.js
+│       │   ├── priority-queue
+│       │   │   ├── PriorityQueue.js
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       └── PriorityQueue.test.js
+│       │   ├── queue
+│       │   │   ├── images
+│       │   │   │   └── queue.jpeg
+│       │   │   ├── Queue.js
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.vi-VN.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   └── __test__
+│       │   │       └── Queue.test.js
+│       │   ├── stack
+│       │   │   ├── images
+│       │   │   │   ├── stack.jpeg
+│       │   │   │   └── stack.jpg
+│       │   │   ├── README.fr-FR.md
+│       │   │   ├── README.ja-JP.md
+│       │   │   ├── README.ko-KR.md
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.ru-RU.md
+│       │   │   ├── README.uk-UA.md
+│       │   │   ├── README.vi-VN.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   ├── Stack.js
+│       │   │   └── __test__
+│       │   │       └── Stack.test.js
+│       │   ├── tree
+│       │   │   ├── avl-tree
+│       │   │   │   ├── AvlTree.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── AvlTRee.test.js
+│       │   │   ├── binary-search-tree
+│       │   │   │   ├── BinarySearchTree.js
+│       │   │   │   ├── BinarySearchTreeNode.js
+│       │   │   │   ├── images
+│       │   │   │   │   └── binary-search-tree.jpg
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       ├── BinarySearchTreeNode.test.js
+│       │   │   │       └── BinarySearchTree.test.js
+│       │   │   ├── BinaryTreeNode.js
+│       │   │   ├── fenwick-tree
+│       │   │   │   ├── FenwickTree.js
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   └── __test__
+│       │   │   │       └── FenwickTree.test.js
+│       │   │   ├── images
+│       │   │   │   └── tree.jpeg
+│       │   │   ├── README.md
+│       │   │   ├── README.pt-BR.md
+│       │   │   ├── README.zh-CN.md
+│       │   │   ├── red-black-tree
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── RedBlackTree.js
+│       │   │   │   └── __test__
+│       │   │   │       └── RedBlackTree.test.js
+│       │   │   ├── segment-tree
+│       │   │   │   ├── README.md
+│       │   │   │   ├── README.pt-BR.md
+│       │   │   │   ├── SegmentTree.js
+│       │   │   │   └── __test__
+│       │   │   │       └── SegmentTree.test.js
+│       │   │   └── __test__
+│       │   │       └── BinaryTreeNode.test.js
+│       │   └── trie
+│       │       ├── images
+│       │       │   └── trie.jpg
+│       │       ├── README.ko-KO.md
+│       │       ├── README.md
+│       │       ├── README.pt-BR.md
+│       │       ├── README.ru-RU.md
+│       │       ├── README.uk-UA.md
+│       │       ├── README.zh-CN.md
+│       │       ├── __test__
+│       │       │   ├── TrieNode.test.js
+│       │       │   └── Trie.test.js
+│       │       ├── Trie.js
+│       │       └── TrieNode.js
+│       ├── playground
+│       │   ├── playground.js
+│       │   ├── README.md
+│       │   └── __test__
+│       │       └── playground.test.js
+│       └── utils
+│           └── comparator
+│               ├── Comparator.js
+│               └── __test__
+│                   └── Comparator.test.js
+├── SDE-DSA-SD-Prep
+│   ├── 01.Basics
+│   │   ├── 1.Maths
+│   │   │   ├── 1.CountTheDigits.md
+│   │   │   ├── 2.ReverseNumber.md
+│   │   │   ├── 3.PalindromeNumber.md
+│   │   │   ├── 4.GCD.md
+│   │   │   ├── 5.ArmstrongNumber.md
+│   │   │   ├── 6.AllDivisors.md
+│   │   │   └── 7.CheckPrime.md
+│   │   ├── 2.Recursion
+│   │   │   ├── 1.N-Names.cpp
+│   │   │   ├── 1.N-Names.md
+│   │   │   ├── 2.1-N.cpp
+│   │   │   ├── 2.1-N.md
+│   │   │   ├── 3.N-1.cpp
+│   │   │   ├── 3.N-1.md
+│   │   │   ├── 4.SumOfN.cpp
+│   │   │   ├── 4.SumOfN.md
+│   │   │   ├── 5.FactofN.cpp
+│   │   │   ├── 5.FactofN.md
+│   │   │   ├── 6.RevArray.cpp
+│   │   │   ├── 6.RevArray.md
+│   │   │   ├── 7.StringPalin.cpp
+│   │   │   ├── 7.StringPalin.md
+│   │   │   ├── 8.Fibonacci.cpp
+│   │   │   └── 8.Fibonacci.md
+│   │   └── 3.Hashing
+│   │       ├── 1.FreqOfArrayEl.cpp
+│   │       ├── 1.FreqOfArrayEl.md
+│   │       ├── 2.HighLowFreqEl.cpp
+│   │       ├── 2.HighLowFreqEl.md
+│   │       ├── 3.FirstUnique.cpp
+│   │       ├── 3.FirstUnique.md
+│   │       ├── 4.FindDifference.cpp
+│   │       ├── 4.FindDifference.md
+│   │       ├── 5.FindDuplicates.cpp
+│   │       ├── 5.FindDuplicates.md
+│   │       ├── 6.IsAnagram.cpp
+│   │       └── 6.IsAnagram.md
+│   ├── 02.Sorting
+│   │   ├── 1.Sorting
+│   │   │   ├── 1.SelectionSort.cpp
+│   │   │   ├── 1.SelectionSort.md
+│   │   │   ├── 2.BubbleSort.cpp
+│   │   │   ├── 2.BubbleSort.md
+│   │   │   ├── 3.InsertionSort.cpp
+│   │   │   └── 3.InsertionSort.md
+│   │   └── 2.Sorting
+│   │       ├── 1.MergeSort.cpp
+│   │       ├── 1.MergeSort.md
+│   │       ├── 2.QuickSort.cpp
+│   │       ├── 2.QuickSort.md
+│   │       ├── 3.HeapSort.cpp
+│   │       ├── 3.HeapSort.md
+│   │       ├── 4.RadixSort.cpp
+│   │       └── 4.RadixSort.md
+│   ├── 03.Arrays
+│   │   ├── 1.Easy
+│   │   │   ├── 10.FindTheMissingNumber.cpp
+│   │   │   ├── 10.FindTheMissingNumber.md
+│   │   │   ├── 11.MaxConsecutiveOnes.cpp
+│   │   │   ├── 11.MaxConsecutiveOnes.md
+│   │   │   ├── 12.NumberThatAppearsOnce.cpp
+│   │   │   ├── 12.NumberThatAppearsOnce.md
+│   │   │   ├── 13.LongestSubarrayWithSumK.cpp
+│   │   │   ├── 13.LongestSubarrayWithSumK.md
+│   │   │   ├── 14.OnePlus.cpp
+│   │   │   ├── 14.OnePlus.md
+│   │   │   ├── 15.RemoveValueFromArray.cpp
+│   │   │   ├── 15.RemoveValueFromArray.md
+│   │   │   ├── 16.ContainerWithMostWater.cpp
+│   │   │   ├── 16.ContainerWithMostWater.md
+│   │   │   ├── 17.MoveZerosToEnd.cpp
+│   │   │   ├── 17.MoveZerosToEnd.md
+│   │   │   ├── 1.LargestElement.cpp
+│   │   │   ├── 1.LargestElement.md
+│   │   │   ├── 2.SecondLargestElement.cpp
+│   │   │   ├── 2.SecondLargestElement.md
+│   │   │   ├── 3.IsArraySorted.cpp
+│   │   │   ├── 3.IsArraySorted.md
+│   │   │   ├── 4.RemoveDuplicates.cpp
+│   │   │   ├── 4.RemoveDuplicates.md
+│   │   │   ├── 5.LeftRotateArrayByOne.cpp
+│   │   │   ├── 5.LeftRotateArrayByOne.md
+│   │   │   ├── 6.RotateArrayByKPlaces.cpp
+│   │   │   ├── 6.RotateArrayByKPlaces.md
+│   │   │   ├── 7.ShiftZerosToEnd.cpp
+│   │   │   ├── 7.ShiftZerosToEnd.md
+│   │   │   ├── 8.LinearSearch.cpp
+│   │   │   ├── 8.LinearSearch.md
+│   │   │   ├── 9.1.FindTheUnion.cpp
+│   │   │   ├── 9.1.FindTheUnion.md
+│   │   │   ├── 9.2.FindTheIntersection.cpp
+│   │   │   └── 9.2.FindTheIntersection.md
+│   │   ├── 2.Medium
+│   │   │   ├── 10.SetMatrixToZeros.cpp
+│   │   │   ├── 10.SetMatrixToZeros.md
+│   │   │   ├── 11.RotateMatrixBy90.cpp
+│   │   │   ├── 11.RotateMatrixBy90.md
+│   │   │   ├── 12.MatrixSpiralTraversal.cpp
+│   │   │   ├── 12.MatrixSpiralTraversal.md
+│   │   │   ├── 1.2Sum.cpp
+│   │   │   ├── 1.2Sum.md
+│   │   │   ├── 13.SubArraysWithSumK.cpp
+│   │   │   ├── 13.SubArraysWithSumK.md
+│   │   │   ├── 15.PartitionLabels.cpp
+│   │   │   ├── 15.PartitionLabels.md
+│   │   │   ├── 16.SortedArraySquares.cpp
+│   │   │   ├── 16.SortedArraySquares.md
+│   │   │   ├── 17.BoatsToSavePeople.cpp
+│   │   │   ├── 17.BoatsToSavePeople.md
+│   │   │   ├── 18.SimpleBankSystem.cpp
+│   │   │   ├── 18.SimpleBankSystem.md
+│   │   │   ├── 19.LaserBeamsInABank.cpp
+│   │   │   ├── 19.LaserBeamsInABank.md
+│   │   │   ├── 20.CountUngaurdedCells.md
+│   │   │   ├── 20.CountUnguardedCells.cpp
+│   │   │   ├── 2.SortArrayOf012.cpp
+│   │   │   ├── 2.SortArrayOf012.md
+│   │   │   ├── 3.MajorityElement.cpp
+│   │   │   ├── 3.MajorityElement.md
+│   │   │   ├── 4.MaxSubarraySum.cpp
+│   │   │   ├── 4.MaxSubarraySum.md
+│   │   │   ├── 5.BuyAndSellStock.cpp
+│   │   │   ├── 5.BuyAndSellStock.md
+│   │   │   ├── 6.RearrangeElementsBySign.cpp
+│   │   │   ├── 6.RearrangeElementsBySign.md
+│   │   │   ├── 7.NextPermutation.cpp
+│   │   │   ├── 7.NextPermutation.md
+│   │   │   ├── 8.LeadersInAnArray.cpp
+│   │   │   ├── 8.LeadersInAnArray.md
+│   │   │   ├── 9.LongestConsecutiveSequence.cpp
+│   │   │   └── 9.LongestConsecutiveSequence.md
+│   │   └── 3.Hard
+│   │       ├── 10.ReversePairs.cpp
+│   │       ├── 10.ReversePairs.md
+│   │       ├── 11.MaximumProductSubarray.cpp
+│   │       ├── 11.MaximumProductSubarray.md
+│   │       ├── 12.ProductOfArrayExceptSelf.cpp
+│   │       ├── 12.ProductOfArrayExceptSelf.md
+│   │       ├── 1.PascalsTriangle.cpp
+│   │       ├── 1.PascalsTriangle.md
+│   │       ├── 2.MajorityElementII.cpp
+│   │       ├── 2.MajorityElementII.md
+│   │       ├── 3.ThreeSum.cpp
+│   │       ├── 3.ThreeSum.md
+│   │       ├── 4.FourSum.cpp
+│   │       ├── 4.FourSum.md
+│   │       ├── 5.CountSubarraysWithXorK.cpp
+│   │       ├── 5.CountSubarraysWithXorK.md
+│   │       ├── 6.MergeOverlappingIntervals.cpp
+│   │       ├── 6.MergeOverlappingIntervals.md
+│   │       ├── 7.MergeSortedArrays.cpp
+│   │       ├── 7.MergeSortedArrays.md
+│   │       ├── 8.FindRepeatingAndMissingNumbers.cpp
+│   │       ├── 8.FindRepeatingAndMissingNumbers.md
+│   │       ├── 9.CountInversions.cpp
+│   │       └── 9.CountInversions.md
+│   ├── 04.Binary_Search
+│   │   ├── 1.BSon1D
+│   │   │   ├── 10.FirstBadVersion.cpp
+│   │   │   ├── 10.FirstBadVersion.md
+│   │   │   ├── 1.BinarySearchOnASortedArray.cpp
+│   │   │   ├── 1.BinarySearchOnASortedArray.md
+│   │   │   ├── 2.SearchInsertPosition.cpp
+│   │   │   ├── 2.SearchInsertPosition.md
+│   │   │   ├── 3.FirstAndLastOccurance.cpp
+│   │   │   ├── 3.FirstAndLastOccurance.md
+│   │   │   ├── 4.SearchInRotatedSortedArrayI.cpp
+│   │   │   ├── 4.SearchInRotatedSortedArrayI.md
+│   │   │   ├── 5.SearchInRotatedSortedArrayII.cpp
+│   │   │   ├── 5.SearchInRotatedSortedArrayII.md
+│   │   │   ├── 6.MinimumInRotatedSortedArray.cpp
+│   │   │   ├── 6.MinimumInRotatedSortedArray.md
+│   │   │   ├── 7.SingleElementInASortedArray.cpp
+│   │   │   ├── 7.SingleElementInASortedArray.md
+│   │   │   ├── 8.FindPeakElement.cpp
+│   │   │   ├── 8.FindPeakElement.md
+│   │   │   ├── 9.ArrangingCoins.cpp
+│   │   │   └── 9.ArrangingCoins.md
+│   │   ├── 2.BSonAnswers
+│   │   │   ├── 10.MedianOfTwoSortedArrays.cpp
+│   │   │   ├── 10.MedianOfTwoSortedArrays.md
+│   │   │   ├── 11.TimeMap.cpp
+│   │   │   ├── 11.TimeMap.md
+│   │   │   ├── 1.KokoEatingBananas.cpp
+│   │   │   ├── 1.KokoEatingBananas.md
+│   │   │   ├── 2.DaysToMakeBouquets.cpp
+│   │   │   ├── 2.DaysToMakeBouquets.md
+│   │   │   ├── 3.SmallestDivisorInThreshold.cpp
+│   │   │   ├── 3.SmallestDivisorInThreshold.md
+│   │   │   ├── 4.CapacityToShipWithinDDays.cpp
+│   │   │   ├── 4.CapacityToShipWithinDDays.md
+│   │   │   ├── 5.FindKthMissingElement.cpp
+│   │   │   ├── 5.FindKthMissingElement.md
+│   │   │   ├── 6.AggressiveCows.cpp
+│   │   │   ├── 6.AggressiveCows.md
+│   │   │   ├── 7.BookAllocation.cpp
+│   │   │   ├── 7.BookAllocation.md
+│   │   │   ├── 8.SplitArrayLargestSum.cpp
+│   │   │   ├── 8.SplitArrayLargestSum.md
+│   │   │   ├── 9.MinimizeMaxDistanceStations.cpp
+│   │   │   └── 9.MinimizeMaxDistanceStations.md
+│   │   └── 3.BSon2D
+│   │       ├── 1.RowWithMaximum1s.cpp
+│   │       ├── 1.RowWithMaximum1s.md
+│   │       ├── 2.SearchInA2DMatrixI.cpp
+│   │       ├── 2.SearchInA2DMatrixI.md
+│   │       ├── 3.SearchInA2DMatrixII.cpp
+│   │       ├── 3.SearchInA2DMatrixII.md
+│   │       ├── 4.FindPeakElementII.cpp
+│   │       └── 4.FindPeakElementII.md
+│   ├── 05.Strings
+│   │   ├── 1.Easy
+│   │   │   ├── 1.RemoveOuterParanthesis.cpp
+│   │   │   ├── 1.RemoveOuterParanthesis.md
+│   │   │   ├── 2.LargestOddNumber.cpp
+│   │   │   ├── 2.LargestOddNumber.md
+│   │   │   ├── 3.LongestCommonPrefix.cpp
+│   │   │   ├── 3.LongestCommonPrefix.md
+│   │   │   ├── 4.IsomorphicStrings.cpp
+│   │   │   ├── 4.IsomorphicStrings.md
+│   │   │   ├── 5.RotateString.cpp
+│   │   │   ├── 5.RotateString.md
+│   │   │   ├── 6.IsAnagram.cpp
+│   │   │   ├── 6.IsAnagram.md
+│   │   │   ├── 7.ValidPalindrome.cpp
+│   │   │   └── 7.ValidPalindrome.md
+│   │   └── 2.Medium
+│   │       ├── 1.FrequencySort.cpp
+│   │       ├── 1.FrequencySort.md
+│   │       ├── 2.MaxDepthOfParenthesis.cpp
+│   │       ├── 2.MaxDepthOfParenthesis.md
+│   │       ├── 3.RomanToInteger.cpp
+│   │       ├── 3.RomanToInteger.md
+│   │       ├── 4.ATOI.cpp
+│   │       ├── 4.ATOI.md
+│   │       ├── 5.LongestPalindromeSubstring.cpp
+│   │       ├── 5.LongestPalindromeSubstring.md
+│   │       ├── 6.SumOfBeautyOfSubstrings.cpp
+│   │       ├── 6.SumOfBeautyOfSubstrings.md
+│   │       ├── 7.ReverseWords.cpp
+│   │       ├── 7.ReverseWords.md
+│   │       ├── 8.GroupAnagrams.cpp
+│   │       ├── 8.GroupAnagrams.md
+│   │       ├── 9.LongestSubstringWithoutRepeatingCharacters.cpp
+│   │       └── 9.LongestSubstringWithoutRepeatingCharacters.md
+│   ├── 06.Linked_List
+│   │   ├── 1.SinglyLinkedList
+│   │   │   ├── 01.1.LLBasic.cpp
+│   │   │   ├── 01.2.Array2LL.cpp
+│   │   │   ├── 02.1.InsertionAtHead.cpp
+│   │   │   ├── 02.2.InsertionAtTail.cpp
+│   │   │   ├── 02.3.InsertionAtK.cpp
+│   │   │   ├── 03.1.DeletionFromHead.cpp
+│   │   │   ├── 03.2.DeletionFromTail.cpp
+│   │   │   ├── 03.3.DeletionatK.cpp
+│   │   │   ├── 04.LLLength.cpp
+│   │   │   ├── 05.SearchInLL.cpp
+│   │   │   └── README.md
+│   │   ├── 2.DoublyLinkedList
+│   │   │   ├── 01.Arr2DLL.cpp
+│   │   │   ├── 02.1.DeletionFromHead.cpp
+│   │   │   ├── 02.2.DeletionFromTail.cpp
+│   │   │   ├── 02.3.DeletionFromK.cpp
+│   │   │   ├── 03.1.InsertionAtHead.cpp
+│   │   │   ├── 03.2.InsertionAtTail.cpp
+│   │   │   ├── 03.3.InsertAtK.cpp
+│   │   │   ├── 04.ReverseDLL.cpp
+│   │   │   └── README.md
+│   │   ├── 3.MediumLL
+│   │   │   ├── 01.MiddleOfLL.cpp
+│   │   │   ├── 01.MiddleOfLL.md
+│   │   │   ├── 02.ReverseLLIterative.cpp
+│   │   │   ├── 02.ReverseLLIterative.md
+│   │   │   ├── 03.ReverseLLRecursive.cpp
+│   │   │   ├── 03.ReverseLLRecursive.md
+│   │   │   ├── 04.DetectALoop.cpp
+│   │   │   ├── 04.DetectALoop.md
+│   │   │   ├── 05.StartingPointInLoop.cpp
+│   │   │   ├── 05.StartingPointInLoop.md
+│   │   │   ├── 06.LengthOfLoop.cpp
+│   │   │   ├── 06.LengthOfLoop.md
+│   │   │   ├── 07.PalindromeLL.cpp
+│   │   │   ├── 07.PalindromeLL.md
+│   │   │   ├── 08.OddEvenLL.cpp
+│   │   │   ├── 08.OddEvenLL.md
+│   │   │   ├── 09.DeleteNthNodeFromTheBack.cpp
+│   │   │   ├── 09.DeleteNthNodeFromTheBack.md
+│   │   │   ├── 10.DeleteMiddleNote.cpp
+│   │   │   ├── 10.DeleteMiddleNote.md
+│   │   │   ├── 11.SortLinkedList.cpp
+│   │   │   ├── 11.SortLinkedList.md
+│   │   │   ├── 12.intersectionOfLLs.cpp
+│   │   │   ├── 12.intersectionOfLLs.md
+│   │   │   ├── 13.Add1toLL.cpp
+│   │   │   ├── 13.Add1toLL.md
+│   │   │   ├── 14.AddTwoNummbersLL.cpp
+│   │   │   ├── 14.AddTwoNummbersLL.md
+│   │   │   ├── 15.SwapPairs.cpp
+│   │   │   ├── 15.SwapPairs.md
+│   │   │   ├── 16.MergeInbetweenZeros.cpp
+│   │   │   ├── 16.MergeInbetweenZeros.md
+│   │   │   ├── 17.DeleteNodesPresentInArray.cpp
+│   │   │   └── 17.DeleteNodesPresentInArray.md
+│   │   ├── 4.MediumDLL
+│   │   │   ├── 01.DeleteAllKeys.cpp
+│   │   │   ├── 01.DeleteAllKeys.md
+│   │   │   ├── 02.PairsWithGivenSum.cpp
+│   │   │   ├── 02.PairsWithGivenSum.md
+│   │   │   ├── 03.RemoveDuplicates.cpp
+│   │   │   └── 03.RemoveDuplicates.md
+│   │   └── 5.HardLL
+│   │       ├── 01.ReveseLLGroup.cpp
+│   │       ├── 01.ReveseLLGroup.md
+│   │       ├── 02.RotateList.cpp
+│   │       ├── 02.RotateList.md
+│   │       ├── 03.MergeTwoSortedLL.cpp
+│   │       ├── 03.MergeTwoSortedLL.md
+│   │       ├── 04.MergeKSortedLists.cpp
+│   │       ├── 04.MergeKSortedLists.md
+│   │       ├── 05.CloneLL.cpp
+│   │       ├── 05.CloneLL.md
+│   │       ├── 06.BrowserHistory.cpp
+│   │       └── 06.BrowserHistory.md
+│   ├── 07.Recursion
+│   │   ├── 1.Basics
+│   │   │   ├── 01.AOTI.cpp
+│   │   │   ├── 02.Pow.cpp
+│   │   │   └── 04.ReverseStack.cpp
+│   │   ├── 2.Subsequence
+│   │   │   ├── 02.GenerateParanthesis.cpp
+│   │   │   ├── 02.GenerateParanthesis.md
+│   │   │   ├── 07.CombinationSum.cpp
+│   │   │   ├── 07.CombinationSum.md
+│   │   │   ├── 08.CombinationSumII.cpp
+│   │   │   ├── 08.CombinationSumII.md
+│   │   │   ├── 09.SubsetSum.cpp
+│   │   │   ├── 09.SubsetSum.md
+│   │   │   ├── 10.SubsetSumII.cpp
+│   │   │   ├── 10.SubsetSumII.md
+│   │   │   ├── 13.PermutaionsOfAString.cpp
+│   │   │   └── 13.PermutaionsOfAString.md
+│   │   └── 3.Hard
+│   │       ├── 01.PalindromePartitioning.cpp
+│   │       └── 01.PalindromePartitioning.md
+│   ├── 09.Stack_N_Queue
+│   │   ├── 01.Basics
+│   │   │   ├── 01.ImplementStackUsingQueue.cpp
+│   │   │   ├── 01.ImplementStackUsingQueue.md
+│   │   │   ├── 02.ImplementQueueUsingStacks.cpp
+│   │   │   ├── 02.ImplementQueueUsingStacks.md
+│   │   │   ├── 03.ValidParanthesis.cpp
+│   │   │   ├── 03.ValidParanthesis.md
+│   │   │   ├── 04.MinStack.cpp
+│   │   │   └── 04.MinStack.md
+│   │   ├── 02.Prefix_Postfix_Infix
+│   │   │   ├── 01.Infix2Postfix.cpp
+│   │   │   ├── 01.Infix2Postfix.md
+│   │   │   ├── 02.Infix2Prefix.cpp
+│   │   │   ├── 02.Infix2Prefix.md
+│   │   │   ├── 03.Postfix2Infix.cpp
+│   │   │   ├── 03.Postfix2Infix.md
+│   │   │   ├── 04.Prefix2Infix.cpp
+│   │   │   ├── 04.Prefix2Infix.md
+│   │   │   ├── 05.Postfix2Prefix.cpp
+│   │   │   ├── 05.Postfix2Prefix.md
+│   │   │   ├── 06.Prefix2Postfix.cpp
+│   │   │   └── 06.Prefix2Postfix.md
+│   │   ├── 03.MonotonicDS
+│   │   │   ├── 01.NextGreaterElement.cpp
+│   │   │   ├── 01.NextGreaterElement.md
+│   │   │   ├── 02.NextGreaterElementII.cpp
+│   │   │   ├── 02.NextGreaterElementII.md
+│   │   │   ├── 03.NextSmallerElement.cpp
+│   │   │   ├── 03.NextSmallerElement.md
+│   │   │   ├── 04.NGEsToRight.cpp
+│   │   │   ├── 04.NGEsToRight.md
+│   │   │   ├── 05.TrappingRainwater.cpp
+│   │   │   ├── 05.TrappingRainwater.md
+│   │   │   ├── 06.SumofSubarrayMinimums.cpp
+│   │   │   ├── 06.SumofSubarrayMinimums.md
+│   │   │   ├── 07.AsteroidCollision.cpp
+│   │   │   ├── 07.AsteroidCollision.md
+│   │   │   ├── 08.RemoveKDigits.cpp
+│   │   │   ├── 08.RemoveKDigits.md
+│   │   │   ├── 09.LargestRectangleInHistogram.cpp
+│   │   │   ├── 09.LargestRectangleInHistogram.md
+│   │   │   ├── 10.MaximumRectangle.cpp
+│   │   │   └── 10.MaximumRectangle.md
+│   │   └── 04.Advanced
+│   │       ├── 01.SlidingWindowMaximum.cpp
+│   │       └── 01.SlidingWindowMaximum.md
+│   ├── .git
+│   │   ├── branches
+│   │   ├── config
+│   │   ├── description
+│   │   ├── HEAD
+│   │   ├── hooks
+│   │   │   ├── applypatch-msg.sample
+│   │   │   ├── commit-msg.sample
+│   │   │   ├── fsmonitor-watchman.sample
+│   │   │   ├── post-update.sample
+│   │   │   ├── pre-applypatch.sample
+│   │   │   ├── pre-commit.sample
+│   │   │   ├── pre-merge-commit.sample
+│   │   │   ├── prepare-commit-msg.sample
+│   │   │   ├── pre-push.sample
+│   │   │   ├── pre-rebase.sample
+│   │   │   ├── pre-receive.sample
+│   │   │   ├── push-to-checkout.sample
+│   │   │   ├── sendemail-validate.sample
+│   │   │   └── update.sample
+│   │   ├── index
+│   │   ├── info
+│   │   │   └── exclude
+│   │   ├── logs
+│   │   │   ├── HEAD
+│   │   │   └── refs
+│   │   │       ├── heads
+│   │   │       │   └── main
+│   │   │       └── remotes
+│   │   │           └── origin
+│   │   │               └── HEAD
+│   │   ├── objects
+│   │   │   ├── info
+│   │   │   └── pack
+│   │   │       ├── pack-03da94ab152ce8c881e99fb8b4cbdf6e73363a0a.idx
+│   │   │       ├── pack-03da94ab152ce8c881e99fb8b4cbdf6e73363a0a.pack
+│   │   │       └── pack-03da94ab152ce8c881e99fb8b4cbdf6e73363a0a.rev
+│   │   ├── packed-refs
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── main
+│   │       ├── remotes
+│   │       │   └── origin
+│   │       │       └── HEAD
+│   │       └── tags
+│   ├── .gitignore
+│   ├── public
+│   │   ├── images
+│   │   │   ├── 000121.png
+│   │   │   ├── 000122.png
+│   │   │   ├── sdep.png
+│   │   │   └── under_construction.png
+│   │   └── README.md
+│   ├── README.md
+│   └── .vscode
+│       ├── c_cpp_properties.json
+│       ├── README.md
+│       ├── settings.json
+│       └── tasks.json
+├── striver-a2z-dsa-Python
+│   ├── .DS_Store
+│   ├── .git
+│   │   ├── branches
+│   │   ├── config
+│   │   ├── description
+│   │   ├── HEAD
+│   │   ├── hooks
+│   │   │   ├── applypatch-msg.sample
+│   │   │   ├── commit-msg.sample
+│   │   │   ├── fsmonitor-watchman.sample
+│   │   │   ├── post-update.sample
+│   │   │   ├── pre-applypatch.sample
+│   │   │   ├── pre-commit.sample
+│   │   │   ├── pre-merge-commit.sample
+│   │   │   ├── prepare-commit-msg.sample
+│   │   │   ├── pre-push.sample
+│   │   │   ├── pre-rebase.sample
+│   │   │   ├── pre-receive.sample
+│   │   │   ├── push-to-checkout.sample
+│   │   │   ├── sendemail-validate.sample
+│   │   │   └── update.sample
+│   │   ├── index
+│   │   ├── info
+│   │   │   └── exclude
+│   │   ├── logs
+│   │   │   ├── HEAD
+│   │   │   └── refs
+│   │   │       ├── heads
+│   │   │       │   └── main
+│   │   │       └── remotes
+│   │   │           └── origin
+│   │   │               └── HEAD
+│   │   ├── objects
+│   │   │   ├── info
+│   │   │   └── pack
+│   │   │       ├── pack-1b21850bdc11f901ca9b30f56066da6f41e33378.idx
+│   │   │       ├── pack-1b21850bdc11f901ca9b30f56066da6f41e33378.pack
+│   │   │       └── pack-1b21850bdc11f901ca9b30f56066da6f41e33378.rev
+│   │   ├── packed-refs
+│   │   └── refs
+│   │       ├── heads
+│   │       │   └── main
+│   │       ├── remotes
+│   │       │   └── origin
+│   │       │       └── HEAD
+│   │       └── tags
+│   ├── .gitattributes
+│   ├── README.md
+│   ├── Step 01 - Basics
+│   │   ├── ALL-DIVISORS.py
+│   │   ├── ARMSTRONG-NUMBER.py
+│   │   ├── BASIC-RECURSION.ipynb
+│   │   ├── CHECK-PALINDROME.py
+│   │   ├── COUNT-PRIMES.py
+│   │   ├── LAMBDA-FUNCTIONS.PY
+│   │   ├── LCM-GCD.py
+│   │   └── REVERSE-NUMBER.py
+│   ├── Step 02 - Sorting Techniques
+│   │   ├── BUBBLE-SORT.py
+│   │   ├── INSERTION-SORT.py
+│   │   ├── MERGE-SORT.py
+│   │   ├── QUICK-SORT.py
+│   │   └── SELECTION-SORT.py
+│   ├── Step 03 - Arrays
+│   │   ├── 2-SUM.py
+│   │   ├── 3-SUM-CLOSEST.py
+│   │   ├── 3-SUM.py
+│   │   ├── 4-SUM.py
+│   │   ├── ARRAY-LEADERS.py
+│   │   ├── BEST-TIME-TO-BUY-SELL-STOCK.py
+│   │   ├── CONTIGUOUS-ARRAY.py
+│   │   ├── COUNT-INVERSIONS.py
+│   │   ├── GRUMPY-BOOKSTORE-OWNER.py
+│   │   ├── KTH-ELEMENT.py
+│   │   ├── LARGEST-SUBARR-WITH-ZERO-SUM.py
+│   │   ├── LONGEST-CONSECUTIVE-SUBSEQ.py
+│   │   ├── LONGEST-SUBARR-WITH-SUM-K.py
+│   │   ├── MAJORITY-ELEMENT-2.py
+│   │   ├── MAJORITY-ELEMENT.py
+│   │   ├── MAX-PRODUCT-SUBARR.py
+│   │   ├── MAX-SUM-SUBARRAY.py
+│   │   ├── MERGE-INTERVALS.py
+│   │   ├── MERGE-SORTED-ARR.py
+│   │   ├── MISSING-REPEATING.py
+│   │   ├── MOVE-ZEROS-TO-END.py
+│   │   ├── NEXT-PERMUTATION.py
+│   │   ├── PASCAL-TRIANG.py
+│   │   ├── PRINT-MAX-SUM-SUBARR.py
+│   │   ├── REMOVE-DUPLICATES-SORTED-ARR.py
+│   │   ├── REV-PAIRS.py
+│   │   ├── ROTATE-ARRAY-D-PLACES.py
+│   │   ├── ROTATE-IMAGE.py
+│   │   ├── SET-MATRIX-ZERO.py
+│   │   ├── SORT-0S-1S-2S.py
+│   │   ├── SPIRAL-MATRIX-IV.py
+│   │   ├── SPIRAL-MATRIX.py
+│   │   ├── SUBARR-SUM-EQ-K.py
+│   │   ├── SUBARR-WITH-XOR-X.py
+│   │   └── UNION-FIND.py
+│   ├── Step 04 - Binary Search
+│   │   ├── 2D-MATRIX-BINARY-SEARCH.py
+│   │   ├── 2D-MATRIX-BS-HARD.py
+│   │   ├── AGGRESSIVE-COWS.py
+│   │   ├── BOOK-ALLOCATION-PROBLEM.py
+│   │   ├── CEIL-FLOOR.py
+│   │   ├── FIRST-LAST-INDEX.py
+│   │   ├── GAS-STATIONS.py
+│   │   ├── KOKO-EATING-BANANAS.py
+│   │   ├── KTH-MISSING-POS.py
+│   │   ├── MAX-1S-ROW.py
+│   │   ├── MEDIAN-IN-MATRIX.py
+│   │   ├── MEDIAN-OF-TWO-SORTED-ARR.py
+│   │   ├── MIN-DAYS-M-BOUQETS.py
+│   │   ├── MIN-IN-ROTATED-ARRAY.py
+│   │   ├── NTH-ROOT.py
+│   │   ├── PAINTERS-PARTITION.py
+│   │   ├── PEAK-ELEMENT-02.py
+│   │   ├── PEAK-ELEMENT.py
+│   │   ├── ROTATION.py
+│   │   ├── SEARCH-INSERT-POSITION.py
+│   │   ├── SEARCH-ROT-SORTED-1.py
+│   │   ├── SEARCH-ROT-SORTED-2.py
+│   │   ├── SHIP-PACKAGES.py
+│   │   ├── SINGLE-ELEMENT.py
+│   │   ├── SMALLEST-DIVISOR.py
+│   │   ├── SPLIT-LARGEST.py
+│   │   └── SQRT.py
+│   ├── Step 05 + 18 - Strings
+│   │   ├── CHECK-ROTATION.py
+│   │   ├── COUNT-PALINDROMIC-SUBSEQ.py
+│   │   ├── COUNT-SAY.py
+│   │   ├── COUNT-SUBSTRS.py
+│   │   ├── FIND-INDEX-OF-FIRST-OCCURENCE.py
+│   │   ├── IMPLEMENT-ATOI.py
+│   │   ├── KMP-PATTERN-MATCHING.py
+│   │   ├── LARGEST-ODD-NUM-IN-STRING.py
+│   │   ├── LONGEST-COMMON-PREFIX.py
+│   │   ├── LONGEST-HAPPY-PREFIX.py
+│   │   ├── LONGEST-PALINDROMIC-SUBSTR.py
+│   │   ├── MAX-SCORE-FROM-REMOVING-SUBSTR.py
+│   │   ├── MIN-ADD-TO-MAKE-PARANTHESES.py
+│   │   ├── RABIN-KARP-REPEATED-STRING-MATCH.py
+│   │   ├── REMOVE-OUTER-PARANTH.py
+│   │   ├── REV-WORDS.py
+│   │   ├── ROMAN-TO-INT.py
+│   │   ├── SHORTEST-PALINDROME.py
+│   │   ├── SORT-CHARS-BY-FREQ.py
+│   │   ├── SUM-OF-BEAUTY-OF-ALL-SUBSTR.py
+│   │   └── VALID-ANAGRAMS.py
+│   ├── Step 06 - Linked List
+│   │   ├── ADD-TWO-NUMBERS.py
+│   │   ├── CLONE-LIST.py
+│   │   ├── DESIGN BASED
+│   │   │   ├── LFU-CACHE.py
+│   │   │   └── LRU-CACHE.py
+│   │   ├── DETECT-CYCLE-II.py
+│   │   ├── DETECT-CYCLE.py
+│   │   ├── FLATTEN-DLL.py
+│   │   ├── FLATTEN-LL.py
+│   │   ├── INSERT-GCD-IN-LINKED-LIST.py
+│   │   ├── INSERT-NODE-DLL.py
+│   │   ├── INTERSECTION-OF-LL.py
+│   │   ├── LENGTH-OF-CYCLE.py
+│   │   ├── ODD-EVEN-GROUPING.py
+│   │   ├── PAIRS-IN-DLL.py
+│   │   ├── PALINDROME.py
+│   │   ├── REMOVE-DUPLICATES-DLL.py
+│   │   ├── REMOVE-NODES-DLL.py
+│   │   ├── REMOVE-NTH-NODE.py
+│   │   ├── REVERSE-DLL.py
+│   │   ├── REVERSE-LL.py
+│   │   ├── REVERSE-NODES-IN-GROUP-OF-K.py
+│   │   ├── ROTATE-LIST.py
+│   │   ├── SORT-0S-1S-2S.py
+│   │   ├── SORT-LIST.py
+│   │   ├── SPLIT-LINKED-LIST-IN-PARTS.py
+│   │   └── TORTOISE-HAIR-METHOD.py
+│   ├── Step 07 - Recursion
+│   │   ├── BETTER-STRING.py
+│   │   ├── COMBINATION-SUM-1.py
+│   │   ├── COMBINATION-SUM-2.py
+│   │   ├── COMBINATION-SUM-3.py
+│   │   ├── GENERATE-ALL-BIN-STRINGS.py
+│   │   ├── GENERATE-PARANTHESES.py
+│   │   ├── M-COLORING-PROBLEM.py
+│   │   ├── N-QUEEN.py
+│   │   ├── PALINDROME-PARTITIONING.py
+│   │   ├── PHONE-NUMBER.py
+│   │   ├── RAT-IN-A-MAZE.py
+│   │   ├── REVERSE-STACK.py
+│   │   ├── SUBSETS.py
+│   │   ├── SUBSET-SUM-1.py
+│   │   ├── SUBSET-SUM-2.py
+│   │   ├── SUDOKU-SOLVER.py
+│   │   ├── WORD-BREAK.py
+│   │   └── WORD-SEARCH.py
+│   ├── Step 08 - Bit Manipulation
+│   │   ├── ALL-DIV-OF-A-NUM.py
+│   │   ├── CHECK-ITH-BIT.py
+│   │   ├── COUNT-BITS-TO-FLIP-A-TO-B.py
+│   │   ├── COUNT-SET-BITS.py
+│   │   ├── DIVIDE-TWO-INT.py
+│   │   ├── POWER-OF-TWO.py
+│   │   ├── PRIME-FACTORISATION.py
+│   │   ├── SET-UNSET-RIGHTMOST-UNSET.py
+│   │   ├── SIEVE.py
+│   │   ├── TWO-NUMBERS-WITH-ODD-OCCURENCE.py
+│   │   └── XOR-L-TO-R.py
+│   ├── Step 09 - Stacks Queues
+│   │   ├── ASTEROID-COLLISION.py
+│   │   ├── CRAWLER-LOG-FOLDER.py
+│   │   ├── INFIX-PREFIX-POSTFIX
+│   │   │   ├── INFIX-POSTFIX.py
+│   │   │   ├── INFIX-PREFIX.py
+│   │   │   ├── POSTFIX-INFIX.py
+│   │   │   ├── POSTFIX-PREFIX.py
+│   │   │   ├── PREFIX-INFIX.py
+│   │   │   └── PREFIX-POSTFIX.py
+│   │   ├── LARGEST-RECTANGLE-IN-HISTOGRAM.py
+│   │   ├── MAXIMAL-RECTANGLE.py
+│   │   ├── MIN-STACK.py
+│   │   ├── NEXT-GREATER-ELEMENT-2.py
+│   │   ├── NEXT-SMALLER.py
+│   │   ├── NUMBER-OF-NGES-TO-THE-RIGHT.py
+│   │   ├── QUEUE-USING-STACK.py
+│   │   ├── REMOVE-K-DIGITS.py
+│   │   ├── SLIDING-WINDOW-MAX.py
+│   │   ├── STACK-USING-LINKEDLIST.py
+│   │   ├── STACK-USING-ONE-QUEUE.py
+│   │   ├── STACK-USING-TWO-QUEUE.py
+│   │   ├── STOCK-SPAN.py
+│   │   ├── SUM-OF-SUBARRAY-MINIMUMS.py
+│   │   ├── SUM-OF-SUBARRAY-RANGES.py
+│   │   ├── TRAPPING-RAINWATER.py
+│   │   └── VALID-PARANTHESES.py
+│   ├── Step 10 - Sliding Window
+│   │   ├── BINARY-SUBARR-WITH-GOAL.py
+│   │   ├── COUNT-K-UNIQ-ELEM-SUBARRAY.py
+│   │   ├── FRUITS-BASKETS.py
+│   │   ├── LONGEST-K-UNIQ-CHARS-SUBSTRING.py
+│   │   ├── LONGEST-REP-CHARS-REPLACE.py
+│   │   ├── LONGEST-SUBSTR-REP-CHARS.py
+│   │   ├── MAX-CONSEC-ONES.py
+│   │   ├── MAX-POINTS-OBTAINED-FROM-CARDS.py
+│   │   ├── MIN-WINDOW-SUBSTRING.py
+│   │   ├── NICE-SUBARRAY.py
+│   │   └── SUBSTRING-CONTAINING-ALL-THREE-CHARS.py
+│   ├── Step 11 - Heaps
+│   │   ├── DESIGN-TWITTER.py
+│   │   ├── DIVIDE-ARR-IN-SETS-OF-K-CONSEC-NUMBERS.py
+│   │   ├── HEAP-SORT.py
+│   │   ├── INTRO-IMPLEMENT.py
+│   │   ├── K-MOST-FREQUENT.py
+│   │   ├── KTH-LARGEST-IN-STREAM.py
+│   │   ├── KTH-LARGEST.py
+│   │   ├── MAX-COMBINATION-SUM.py
+│   │   ├── MEDIAN-DATA-STREAM.py
+│   │   ├── MERGE-K-LINKEDLISTS.py
+│   │   ├── MERGE-K-SORTED-ARR.py
+│   │   ├── MIN-COST-OF-ROPE.py
+│   │   ├── REPLACE-WITH-RANK.py
+│   │   └── TASK-SCHEDULER.py
+│   ├── Step 12 - Greedy Algorithm
+│   │   ├── ASSIGN-COOKIES.py
+│   │   ├── CANDY.py
+│   │   ├── COIN-CHANGE.py
+│   │   ├── FRACTIONAL-KNAPSACK.py
+│   │   ├── INSERT-INTERVAL.py
+│   │   ├── JOB-SEQ-PROBLEM.py
+│   │   ├── JUMP-GAME-01.py
+│   │   ├── JUMP-GAME-02.py
+│   │   ├── MERGE-INTERVALS.py
+│   │   ├── MIN-NUMBER-PLATFORMS.py
+│   │   ├── N-MEETINGS.py
+│   │   ├── NON-OVERLAPPING-INTERVALS.py
+│   │   ├── PAGE-FAULT.py
+│   │   ├── SHORTEST-JOB-FIRST.py
+│   │   ├── VALID-PARANTHESES-01.py
+│   │   └── VALID-PARANTHESES-02.py
+│   ├── Step 13 + 14 - Trees + BST
+│   │   ├── BALANCED-BINARY-TREE.py
+│   │   ├── BFS-TRAVERSALS.py
+│   │   ├── BINARY-TREE-RIGHT-SIDE-VIEW.py
+│   │   ├── CONSTRUCT-BINARY-TREE-FROM-PRE-IN-TRAVERSAL.py
+│   │   ├── CONVERT-SORTED-ARR-TO-BST.py
+│   │   ├── COUNT-GOOD-NODES.py
+│   │   ├── DFS-TRAVERSALS.py
+│   │   ├── DIAMETER-OF-BINARY-TREE.py
+│   │   ├── INVERT-BINARY-TREE.py
+│   │   ├── KTH-SMALLEST-ELEMENT-IN-BST.py
+│   │   ├── LOWEST-COMMON-ANCESTOR.py
+│   │   ├── MAX-DEPTH-OF-BINARY-TREE.py
+│   │   ├── MAX-PATH-SUM.py
+│   │   ├── SAME-TREE.py
+│   │   ├── SEARCH-IN-BST.py
+│   │   ├── SERIALISE-DESERIALISE.py
+│   │   ├── SUBTREE-OF-ANOTHER-TREE.py
+│   │   └── VALIDATE-BST.py
+│   ├── Step 15 - Graphs
+│   │   ├── 01-MATRIX.py
+│   │   ├── ACCOUNT-MERGE.py
+│   │   ├── ALIENS-DICTIONARY.py
+│   │   ├── BELLMAN-FORD.py
+│   │   ├── BFS.py
+│   │   ├── BINARY-MAZE-SHORTEST-PATH.py
+│   │   ├── BIPARTITE-GRAPH.py
+│   │   ├── CHEAPEST-FLIGHT-K-STOPS.py
+│   │   ├── COURSE-SCHEDULE-1.py
+│   │   ├── COURSE-SCHEDULE-2.py
+│   │   ├── DFS.py
+│   │   ├── DIRECTED-GRAPH-CYCLE-BFS.py
+│   │   ├── DIRECTED-GRAPH-CYCLE-DFS.py
+│   │   ├── DISJOINT-SET-IMPLEMENTATION.py
+│   │   ├── DJIKSTRA-ALGORITHM.py
+│   │   ├── ENCLAVES.py
+│   │   ├── EVENTUAL-SAFE-STATES.py
+│   │   ├── FLOOD-FILL.py
+│   │   ├── FLOYD-WARSHALL.py
+│   │   ├── MAKE-A-LARGE-ISLAND.py
+│   │   ├── MINIMUM-EFFORT-PATH.py
+│   │   ├── MIN-MULTIPLICATIONS-TO-REACH-END.py
+│   │   ├── MOST-STONES-REMOVED-WITHIN-SAME-ROW.py
+│   │   ├── MST-KRUSKAL-ALGO.py
+│   │   ├── MST-PRIMS-ALGORITHM.py
+│   │   ├── NETWORK-DELAY.py
+│   │   ├── NUMBER-PROVINCES.py
+│   │   ├── NUM-WAYS-TO-ARRIVE-AT-DESTINATION.py
+│   │   ├── OPERATIONS-TO-MAKE-NETWORK-CONNECTED.py
+│   │   ├── ROTTEN-ORANGES.py
+│   │   ├── SHORTEST-PATH-UG.py
+│   │   ├── SMALLEST-DISTANCE-THRESHOLD.py
+│   │   ├── SURROUNDED-REGIONS.py
+│   │   ├── TOPOLOGICAL-SORT-BFS-KAHNS-ALGO.py
+│   │   ├── TOPOLOGICAL-SORT-DFS.py
+│   │   ├── UNDIRECTED-GRAPH-CYCLE-BFS.py
+│   │   ├── UNDIRECTED-GRAPH-CYCLE-DFS.py
+│   │   ├── WORD-LADDER-1.py
+│   │   └── WORD-LADDER-2.py
+│   ├── Step 16 - Dynamic Programming
+│   │   ├── 0-1-KNAPSACK.py
+│   │   ├── BURST-BALLOON-02.py
+│   │   ├── CHOCO-PICKUP.py
+│   │   ├── CLIMBING-STAIRS.py
+│   │   ├── DELETE-OPERATIONG-MAKE-STRING-SAME.py
+│   │   ├── DISTINCT-SUBSEQ.py
+│   │   ├── DP-SQUARE-COUNT-SUBMATRICS.py
+│   │   ├── EDIT-DISTANCE.py
+│   │   ├── FROG-JUMP.py
+│   │   ├── HOUSE-ROBBER-1.py
+│   │   ├── HOUSE-ROBBER-2.py
+│   │   ├── LIS-01-IMPLEMENT.py
+│   │   ├── LIS-02-PRINT-LIS.py
+│   │   ├── LIS-03-LARGEST-DIV-SUBSET.py
+│   │   ├── LIS-04-NUMBER-LIS.py
+│   │   ├── LIS-05-BITONIC.py
+│   │   ├── LIS-06-LONGEST-STRING-CHAIN.py
+│   │   ├── LONGEST-COMMON-SUBSEQ.py
+│   │   ├── LONGEST-COMMON-SUBSTRING.py
+│   │   ├── LONGEST-PALINDROMIC-SUBSEQ.py
+│   │   ├── MCM-01-MCM.py
+│   │   ├── MCM-02-MIN-COST-TO-CUT-STICK.py
+│   │   ├── MIN-FALLING-PATH-SUM.py
+│   │   ├── MINIMAL-COST.py
+│   │   ├── MIN-INSERTIONS-TO-MAKE-STRING-PALINDROME.py
+│   │   ├── MIN-PATH-SUM-TRIANGLE.py
+│   │   ├── NINJAS-TRAINING.py
+│   │   ├── PRINT-LONGEST-COMMON-SUBSEQ.py
+│   │   ├── SHORTEST-COMMON-SUPERSEQ.py
+│   │   ├── STOCKS-1.py
+│   │   ├── STOCKS-2.py
+│   │   ├── STOCKS-3.py
+│   │   ├── STOCKS-4.py
+│   │   ├── STOCKS-5.py
+│   │   ├── STOCKS-6.py
+│   │   ├── SUBSEQ-01-SUBSET-SUM-PROBLEM.py
+│   │   ├── SUBSEQ-02-PARTITION-EQUAL-SUBSET-SUM.py
+│   │   ├── SUBSEQ-03-PARTITION-ARR-TO-MIN-SUM-DIFF.py
+│   │   ├── SUBSEQ-04-COUNT-SUBSET-EQ-TO-GIVEN-SUM.py
+│   │   ├── SUBSEQ-05-PARTN-WITH-GIVEN-DIFF.py
+│   │   ├── SUBSEQ-06-COIN-CHANGE.py
+│   │   ├── SUBSEQ-07-TARGET-SUM.py
+│   │   ├── SUBSEQ-08-COIN-CHANGE2.py
+│   │   ├── SUBSEQ-09-KNAPSACK.py
+│   │   ├── SUBSEQ-10-ROD-CUTTING.py
+│   │   ├── UNIQUE-PATHS-1.py
+│   │   ├── UNIQUE-PATHS-2.py
+│   │   └── WILDCARD-MATCHING.py
+│   └── Step 17 - Tries
+│       ├── DESIGN-ADD-SEARCH-DATA-STRUCTURE.py
+│       ├── DP-ON-TRIES-MIN-VALID-SUBSTRING.py
+│       ├── IMPLEMENT-TRIE.py
+│       └── WORD-SEARCH-2.py
+└── Strivers-A2Z-DSA-Sheet-C++
+    ├── 01.Arrays
+    │   ├── 1.Easy
+    │   │   ├── 01.Largest_element_in_array.cpp
+    │   │   ├── 02.Second_largest_element_in_array.cpp
+    │   │   ├── 03.Check_if_array_is_sorted_and_rotated.cpp
+    │   │   ├── 04.Remove_duplicates_from_sorted_array.cpp
+    │   │   ├── 05.Rotate_array_left_by_1place.cpp
+    │   │   ├── 06.Rotate_array_left&right_by_k_places.cpp
+    │   │   ├── 07.Move_0's_to_end.cpp
+    │   │   ├── 08.Linear_search.cpp
+    │   │   ├── 09.Union_of_2_sorted_arrays.cpp
+    │   │   ├── 10.Missing_number.cpp
+    │   │   ├── 11.Max_consecutive_1's.cpp
+    │   │   ├── 12.Longest_subarray_with_given_sum.cpp
+    │   │   └── 13.Find_element_present_only_once.cpp
+    │   ├── 2.Medium
+    │   │   ├── 01.2_sum_problem.cpp
+    │   │   ├── 02.Sort_0_1_2.cpp
+    │   │   ├── 03.Majority_element.cpp
+    │   │   ├── 04.Kadane's_algorithm.cpp
+    │   │   ├── 05.Number_of_subarray_sum_equal_k.cpp
+    │   │   ├── 06.Stock_buy_sell.cpp
+    │   │   ├── 07.Rearange_elements_by_sign.cpp
+    │   │   ├── 08.Next_permutation.cpp
+    │   │   ├── 09.Leaders_in_array.cpp
+    │   │   ├── 10.Longest_consecutive_subsequence.cpp
+    │   │   ├── 11.Set_matrix_0's.cpp
+    │   │   ├── 12.Rotate_matrix.cpp
+    │   │   └── 13.Spiral_traversal.cpp
+    │   └── 3.Hard
+    │       ├── 01.Pascal_triangle.cpp
+    │       ├── 02.Majority_element_2.cpp
+    │       ├── 03.3_sum.cpp
+    │       ├── 04.4_sum.cpp
+    │       ├── 05.Largest_subarray_with_0sum.cpp
+    │       ├── 06.Subarrays_with_xor_k.cpp
+    │       ├── 07.Merge_overlapping_subinterval.cpp
+    │       ├── 08.Merge_2_sorted_array_without_space.cpp
+    │       ├── 09.Repeating_and_missing_numbers.cpp
+    │       ├── 10.Count_inversions.cpp
+    │       ├── 11.Reverse_pairs.cpp
+    │       ├── 12.Maximum_product_subarray.cpp
+    │       └── 13.Longest_subarray_with_sum_k_containg_+ves_and_-ves.cpp
+    ├── 02.Binary Search
+    │   ├── 1D Arrays
+    │   │   ├── 01.Find_x_in_sorted_array.cpp
+    │   │   ├── 02.Implement_lower_bound.cpp
+    │   │   ├── 03.Implement_lower_upper_bound.cpp
+    │   │   ├── 04.Search_insert_position.cpp
+    │   │   ├── 05.Check_If_array_is_sorted.cpp
+    │   │   ├── 06.First_and_last_position.cpp
+    │   │   ├── 07.Number_of_occurences.cpp
+    │   │   ├── 08.Find_peak_element.cpp
+    │   │   ├── 09.Search_in_rotated_sorted_array.cpp
+    │   │   ├── 10.Search_in_rotated_sorted_array_with_duplicates.cpp
+    │   │   ├── 11.Find_the_minimum_element_in_sorted_rotated_array.cpp
+    │   │   ├── 12.Find_single_element_in_sorted_array.cpp
+    │   │   └── 13.Find_how_many_times_array_is_rotated.cpp
+    │   ├── 2D Arrays
+    │   │   ├── 1.Row_with_maximum_number_of_1's.cpp
+    │   │   ├── 2.Search_in_sorted_matrix.cpp
+    │   │   ├── 3.Search_in_rowwise_sorted_matrix.cpp
+    │   │   ├── 4.Peak_element_in_matrix.cpp
+    │   │   └── 5.Matrix_median.cpp
+    │   └── In Search Space
+    │       ├── 01.Square_root_of_number.cpp
+    │       ├── 02.Nth_root_of_integer.cpp
+    │       ├── 03.Koko_eating_banana.cpp
+    │       ├── 04.Minimum_days_to_make_boquets.cpp
+    │       ├── 05.Find_smallest_integer.cpp
+    │       ├── 06.Capacity_to_ship_packages.cpp
+    │       ├── 08.Aggresive_cows.cpp
+    │       ├── 09.Book_allocation.cpp
+    │       ├── 10.Split_array_largest.cpp
+    │       ├── 11.Kth_missing_number.cpp
+    │       ├── 12.Gas_station.cpp
+    │       ├── 13.Median_of_two_sorted_arrays.cpp
+    │       └── 14.Kth_element_of_two_sorted_arrays.cpp
+    ├── 03.Strings
+    │   ├── 1.Easy
+    │   │   ├── 01.Remove_outer_parenthesis.cpp
+    │   │   ├── 02.Reverse_words_in_string.cpp
+    │   │   ├── 03.Largest_odd_number_in_string.cpp
+    │   │   ├── 04.Longest_common_prefix.cpp
+    │   │   ├── 05.Isomorphic_string.cpp
+    │   │   ├── 06.Check_for_rotated_string.cpp
+    │   │   └── 07.Valid_anagram.cpp
+    │   └── 2.Medium
+    │       ├── 01.Sort_characters_by_frequency.cpp
+    │       ├── 02.Max_nesting_depth_of_parenthesis.cpp
+    │       ├── 03.Roman_to_Integer.cpp
+    │       ├── 04.Implement_atoi.cpp
+    │       ├── 05.Count_the_number_of_substrings_with_k_unique_characters.cpp
+    │       ├── 06.Longest_palindromic_substring.cpp
+    │       └── 07.Sum_of_beauty_of_all_substrings.cpp
+    ├── 04.Linked List
+    │   ├── 1. Single Linked List
+    │   │   ├── 01.Intro_to_linked_list.cpp
+    │   │   ├── 02.Inserting_node_to_linked_list.cpp
+    │   │   ├── 03.Deleting_node_in_linked_list.cpp
+    │   │   ├── 04.Count_the_number_of_nodes_linked_list.cpp
+    │   │   └── 05.Search_element_in_linked_list.cpp
+    │   ├── 2.Doubly Linked List
+    │   │   ├── 01.Introduction_to_Double_LL.cpp
+    │   │   ├── 02.Insert_node_in_DLL.cpp
+    │   │   ├── 03.Delete_node_in_DLL.cpp
+    │   │   └── 04.Reverse_DLL.cpp
+    │   ├── 3.Medium Problems of LL
+    │   │   ├── 01.Find_mid_of_LL.cpp
+    │   │   ├── 02.Reverse_LL.cpp
+    │   │   ├── 03.Detect_loop_in_LL.cpp
+    │   │   ├── 04.Start_of_cycle_in_LL.cpp
+    │   │   ├── 05.Count_nodes_in_loop.cpp
+    │   │   ├── 06.Check_for_palindrome_LL.cpp
+    │   │   ├── 07.Odd_even_LL.cpp
+    │   │   ├── 08.Delete_nth_node_from_back.cpp
+    │   │   ├── 09.Delete_mid_of_LL.cpp
+    │   │   ├── 10.Sort_LL.cpp
+    │   │   ├── 11.Sort_0_1_2_in_LL.cpp
+    │   │   ├── 12.Add_1_to_LL.cpp
+    │   │   └── 13.Add_two_LL.cpp
+    │   ├── 4.Medium Problems of DLL
+    │   │   ├── 01.Delete_nodes_from_dll.cpp
+    │   │   ├── 02.Pair_sum_in_dll.cpp
+    │   │   └── 03.Remove_duplicates_from_dll.cpp
+    │   └── 5.Hard Promblems of LL
+    │       ├── 01.Reverse_k_node_in_groups.cpp
+    │       ├── 02.Rotate_LL_k_times.cpp
+    │       ├── 03.Copy_LL_with_random_pointers.cpp
+    │       └── 04.Flatten_LL.cpp
+    ├── 05.Recursion
+    │   ├── 1.Get Strong Hold
+    │   │   ├── 01.Implement_atoi_via_recursion.cpp
+    │   │   ├── 02.Count_good_numbers.cpp
+    │   │   ├── 03.Reverse_stack_using_recursion.cpp
+    │   │   └── 04.Sort_stack_using_recursion.cpp
+    │   ├── 2.Subsequences Pattern
+    │   │   ├── 01.Genereate all valid parenthesis.cpp
+    │   │   ├── 02.Power set.cpp
+    │   │   ├── 03.Count distinct substrings.cpp
+    │   │   ├── 04.Count subsets with sum equal to k.cpp
+    │   │   ├── 05.Subset 1.cpp
+    │   │   ├── 06.Subset 2.cpp
+    │   │   ├── 07.Combination Sum 1.cpp
+    │   │   ├── 08.Combination Sum 2.cpp
+    │   │   ├── 09.Combination Sum 3.cpp
+    │   │   └── 10.Letter combinations of phone.cpp
+    │   └── 3.Try Out All Combos
+    │       ├── 01.Palindrome partioning.cpp
+    │       ├── 02.Word search in grid.cpp
+    │       ├── 03.Rat in maze.cpp
+    │       ├── 04.M coloring problem.cpp
+    │       ├── 05.N queens.cpp
+    │       ├── 06.Word Break.cpp
+    │       └── 07.Sudoku solver.cpp
+    ├── 06.Bit Manipulation
+    │   ├── 1. Learn Bit Manipulation
+    │   │   ├── 01.Bit Manipulation.cpp
+    │   │   ├── 02.Check for the ith bit.cpp
+    │   │   ├── 03.Check for odd even.cpp
+    │   │   ├── 04.Check for the power of 2.cpp
+    │   │   ├── 05.Set the righmost unset bit.cpp
+    │   │   ├── 06.Swap two numbers without temporary variable.cpp
+    │   │   ├── 07.Divide two numbers using bit maipulation.cpp
+    │   │   └── 08.Count set bit from numbers 1 to n.cpp
+    │   ├── 2. Interview Problems
+    │   │   ├── 01. Minimum bit flips.cpp
+    │   │   ├── 02. Exceptionally odd.cpp
+    │   │   └── 03. XOR of numbers from L to R.cpp
+    │   └── 3. Advanced Maths
+    │       ├── 01. Prime factors of number.cpp
+    │       ├── 02. All divisors of number.cpp
+    │       ├── 03. Sieve of Eratosthenes.cpp
+    │       ├── 04. Prime factorization using Sieve.cpp
+    │       └── 05. Fast Power.cpp
+    ├── 07.Stack and Queues
+    │   ├── 1. Learning
+    │   │   ├── 01. Implement stack using array.cpp
+    │   │   ├── 02. Implement queue using array.cpp
+    │   │   ├── 03. Implement stack using queue.cpp
+    │   │   ├── 04. Implement queue using stacks.cpp
+    │   │   ├── 05. Implement stack using linked list.cpp
+    │   │   ├── 06. Valid Parenthesis.cpp
+    │   │   └── 07. Implement min stack.cpp
+    │   ├── 2. Infix, Postfix, and Prefix
+    │   │   ├── 01. Infix to postfix.cpp
+    │   │   ├── 02. Infix to prefix.cpp
+    │   │   ├── 03. Prefix to infix.cpp
+    │   │   ├── 04. Prefix to postfix.cpp
+    │   │   ├── 05. Postfix to infix.cpp
+    │   │   └── 06. Postfix to prefix.cpp
+    │   ├── 3. Monotonic Stack and Queue
+    │   │   ├── 01. Next Greater Element.cpp
+    │   │   ├── 02. Next Greater Element 2.cpp
+    │   │   ├── 03. Previous Smaller Element.cpp
+    │   │   ├── 04. Trapping Rainwater.cpp
+    │   │   ├── 05. Sum of subarray minimum.cpp
+    │   │   ├── 06. Sum of range of all subarray.cpp
+    │   │   ├── 07. Remove K elements.cpp
+    │   │   ├── 08. Largest Rectangle in Histogram.cpp
+    │   │   ├── 09. Maximal Rectangle in binary matrix.cpp
+    │   │   └── 10. Asteroids Collision.cpp
+    │   └── 4. Implementation
+    │       ├── 01. Sliding window maximum.cpp
+    │       ├── 02. Stock span problem.cpp
+    │       ├── 03. Celebrity Problem.cpp
+    │       └── 04. LRU Cache.cpp
+    ├── 08. Sliding Window
+    │   ├── 1. Medium Problems
+    │   │   ├── 01. Longest Substring Without Repeating Characters.cpp
+    │   │   ├── 02. Max Consecutive 1's.cpp
+    │   │   ├── 03. Fruit into Baskets.cpp
+    │   │   ├── 04. Longest Repeating Character.cpp
+    │   │   ├── 05. Binary Subarrays with Sum.cpp
+    │   │   ├── 06. Count the number of nice subarrays.cpp
+    │   │   ├── 07. Number of Substrings Containing all 3 characters.cpp
+    │   │   └── 08. Maximum Points you can obtaln form the card.cpp
+    │   └── 2. Hard Problems
+    │       ├── 01. Longest Substring with at most K unique characters.cpp
+    │       ├── 02. Count the number of substrings with exactly K unique characters.cpp
+    │       └── 03. Minimum Window Substring.cpp
+    ├── 09. Heaps
+    │   ├── 1. Learning
+    │   │   ├── 01. Implement min heap.cpp
+    │   │   ├── 02. Check if array is heap.cpp
+    │   │   └── 03. Convert min heap to max heap.cpp
+    │   ├── 2. Medium Problems
+    │   │   ├── 01. Kth largest element.cpp
+    │   │   ├── 02. Kth smallest element.cpp
+    │   │   ├── 03. Merge K sorted arrays.cpp
+    │   │   ├── 04. Merge K sorted Lists.cpp
+    │   │   ├── 05. Arrange by rank.cpp
+    │   │   ├── 06. Task Scheduler.cpp
+    │   │   └── 07. Divide array into sets of K consecutive number.cpp
+    │   └── 3. Hard Problems
+    │       ├── 01. Design Twitter.cpp
+    │       ├── 02. Minimum Cost to join n ropes.cpp
+    │       ├── 03. Kth largest element in stream.cpp
+    │       ├── 04. Maximum K sum combinations.cpp
+    │       ├── 05. Median in a stream.cpp
+    │       └── 06. Top K frequent elements.cpp
+    ├── 10. Greedy Approach
+    │   ├── 1. Easy
+    │   │   ├── 01. Assign Cookies.cpp
+    │   │   ├── 02. Fractional Knapsack.cpp
+    │   │   ├── 03. Lemonade Exchange.cpp
+    │   │   └── 04. Valid Parenthesis String.cpp
+    │   └── 2. Medium
+    │       ├── 01. N Meetings in one room.cpp
+    │       ├── 02. Jump Game.cpp
+    │       ├── 03. Jump Game 2.cpp
+    │       ├── 04. Minimum Platforms.cpp
+    │       ├── 05. Job Sequencing Problem.cpp
+    │       ├── 06. Candy.cpp
+    │       ├── 07. Insert Interval.cpp
+    │       └── 08. Non Overlapping Intervals.cpp
+    ├── 11. Binary Trees
+    │   ├── 1. Traversals
+    │   │   ├── 01. Introduction to trees.cpp
+    │   │   ├── 02. Binary Tree representation.cpp
+    │   │   ├── 03. Preorder Traversal.cpp
+    │   │   ├── 04. Inorder Traversal.cpp
+    │   │   ├── 05. Postorder Traversal.cpp
+    │   │   ├── 06. Level Order Traversal.cpp
+    │   │   ├── 07. Iterative Preorder Traversal.cpp
+    │   │   ├── 08. Iterative Inorder Traversal.cpp
+    │   │   ├── 09. Iterative Postorder.cpp
+    │   │   └── 10. All in one traversal.cpp
+    │   ├── 2. Medium Problems
+    │   │   ├── 01. Height of binary tree.cpp
+    │   │   ├── 02. Balanced Binary Tree.cpp
+    │   │   ├── 03. Diameter of Binary Tree.cpp
+    │   │   ├── 04. Maximum Path Sum.cpp
+    │   │   ├── 05. Same Tree.cpp
+    │   │   ├── 06. Zig-Zag Traversal.cpp
+    │   │   ├── 07. Boundary Traversal.cpp
+    │   │   ├── 08. Vertical Order Traversal.cpp
+    │   │   ├── 09. Top View.cpp
+    │   │   ├── 10. Bottom View.cpp
+    │   │   ├── 11. Left or Right View.cpp
+    │   │   └── 12. Symmetric Tree.cpp
+    │   └── 3. Hard
+    │       ├── 01. All root to leaf paths.cpp
+    │       ├── 02. Lowest Common Ancestor.cpp
+    │       ├── 03. Max width of binary tree.cpp
+    │       ├── 04. Check children sum property.cpp
+    │       ├── 05. All nodes at distance K.cpp
+    │       ├── 06. Min time to burn binary tree.cpp
+    │       ├── 07. Count nodes in complete binary tree.cpp
+    │       ├── 08. Construct BT from inorder and preorder.cpp
+    │       ├── 09. Construct BT from inorder and postorder.cpp
+    │       ├── 11. Morris Preorder Traversal.cpp
+    │       ├── 12. Morris Inorder Traversal.cpp
+    │       ├── 13. Flatten Binary Tree.cpp
+    │       └── 14. Serialize and Deserialize.cpp
+    ├── 12. Binary Search Trees
+    │   ├── 1. Concept
+    │   │   ├── 01. Intro to BST.cpp
+    │   │   ├── 02. Search in BST.cpp
+    │   │   └── 03. Minimum value in BST.cpp
+    │   └── 2. Practice Problems
+    │       ├── 01. Ceil in BST.cpp
+    │       ├── 02. Floor in BST.cpp
+    │       ├── 03. Insert into BST.cpp
+    │       ├── 04. Delete from BST.cpp
+    │       ├── 05. Kth smallest element in BST.cpp
+    │       ├── 06. Validate BST.cpp
+    │       ├── 07. LCA in BST.cpp
+    │       ├── 08. Build BST from Preorder Traversal.cpp
+    │       ├── 09. BST Iterator.cpp
+    │       ├── 10. Two Sum in BST.cpp
+    │       ├── 11. Recover BST.cpp
+    │       └── 12. Largest BST in Binary Tree.cpp
+    ├── 13. Graphs
+    │   ├── 1. Learning
+    │   │   ├── 01. Count the number of graphs.cpp
+    │   │   ├── 02. Graph Representation.cpp
+    │   │   ├── 03. BFS.cpp
+    │   │   └── 04. DFS.cpp
+    │   ├── 2. Traversal Problems
+    │   │   ├── 01. Count the number of provinces.cpp
+    │   │   ├── 02. Rotten Oranges.cpp
+    │   │   ├── 03. Flood-Fill Algorithm.cpp
+    │   │   ├── 04. Detect Cycle in Undirected Graph.cpp
+    │   │   ├── 05. 01 Matrix.cpp
+    │   │   ├── 06. Surrounded Regions.cpp
+    │   │   ├── 07. Number of Enclaves.cpp
+    │   │   ├── 08. Word Ladder.cpp
+    │   │   ├── 10. Distinct Islands.cpp
+    │   │   ├── 11. Bipartite Graph.cpp
+    │   │   └── 12. Detect Cycle in Directed Graph.cpp
+    │   ├── 3. Topo Sort Problems
+    │   │   ├── 01. Topological Sorting.cpp
+    │   │   ├── 02. Kahn's Algorithm.cpp
+    │   │   ├── 03. Course Scheduler 1.cpp
+    │   │   ├── 04. Course Scheduler 2.cpp
+    │   │   ├── 05. Find Eventual Safe State.cpp
+    │   │   └── 06. Alien Dictonary.cpp
+    │   ├── 4. Shortest Path Problems
+    │   │   ├── 01. Shortest path in Undirected Graph having unit distance.cpp
+    │   │   ├── 02. Shortest path in DAG.cpp
+    │   │   ├── 03. Dijkstra's Algorithm.cpp
+    │   │   ├── 04. Shortest Path in binary matrix.cpp
+    │   │   ├── 05. Path with minimum effort.cpp
+    │   │   ├── 06. Cheapest Flights with K stops.cpp
+    │   │   ├── 07. Network Delay Time.cpp
+    │   │   ├── 08. Bellman Ford Algorithm.cpp
+    │   │   ├── 09. Floyd Warshall Algorithm.cpp
+    │   │   ├── 10. Find city with smallest number of neighbours.cpp
+    │   │   └── 11. Number of ways to arrive the destination with minimum distance.cpp
+    │   ├── 5. MST Problems
+    │   │   ├── 01. Prim's Algorithm.cpp
+    │   │   ├── 02. Kruskal's Algorithm.cpp
+    │   │   ├── 03. Number of Operations to make Network.cpp
+    │   │   ├── 04. Most stones removed.cpp
+    │   │   ├── 05. Account Merge.cpp
+    │   │   ├── 06. Number of islands 2.cpp
+    │   │   ├── 07. Making Large Island.cpp
+    │   │   └── 08. Swim in rising water.cpp
+    │   └── 6. Other Algorithms
+    │       ├── 01. Bridges in graph.cpp
+    │       └── 02. Strongly Connected Components.cpp
+    ├── 14. Dynamic Programming
+    │   ├── 1. Intro to DP
+    │   │   └── 01. Find the nth fibonacci number.cpp
+    │   ├── 2. 1D DP
+    │   │   ├── 01. Climbing Stairs.cpp
+    │   │   ├── 02. Frog Jump.cpp
+    │   │   ├── 03. Frog K Jumps.cpp
+    │   │   ├── 04. House Robber.cpp
+    │   │   └── 05. House Robber 2.cpp
+    │   ├── 3. 2D DP
+    │   │   ├── 01. Ninja Training.cpp
+    │   │   ├── 02. Unique Paths.cpp
+    │   │   ├── 03. Unique Paths 2.cpp
+    │   │   ├── 04. Minimum Path Sum.cpp
+    │   │   ├── 05. Minimum Path in Triangle.cpp
+    │   │   └── 06. Minimum Falling Path Sum.cpp
+    │   ├── 4. DP on Subsequences
+    │   │   ├── 01. Subset sum equal to k.cpp
+    │   │   ├── 02. Partition array in two equal sum subsets.cpp
+    │   │   ├── 03. Minimum Sum Partition.cpp
+    │   │   ├── 04. Count number of subsets with sum K.cpp
+    │   │   ├── 05. Partition with given difference.cpp
+    │   │   ├── 06. 01 Knapsack.cpp
+    │   │   ├── 07. Coin Change.cpp
+    │   │   ├── 08. Target Sum.cpp
+    │   │   ├── 09. Coin Change 2.cpp
+    │   │   ├── 10. Unbounded Knapsack.cpp
+    │   │   └── 11. Rod Cutting Problem.cpp
+    │   ├── 5. DP on Strings
+    │   │   ├── 01. Longest Common Subsequence.cpp
+    │   │   ├── 02. Print the LCS.cpp
+    │   │   ├── 03. Longest Common Substring.cpp
+    │   │   ├── 04. Longest Palindromic Subsequence.cpp
+    │   │   ├── 05. Minimum steps to make string palindrome.cpp
+    │   │   ├── 06. Minimum steps to make other string.cpp
+    │   │   ├── 07. Shortest Common Supersequence.cpp
+    │   │   ├── 08. Distinct Subsequences.cpp
+    │   │   └── 09. Wildcard Matching.cpp
+    │   ├── 6. DP on Stocks
+    │   │   ├── 01. Best time to buy and sell stocks.cpp
+    │   │   ├── 02. Best time to buy and sell stock 2.cpp
+    │   │   ├── 03. Best time to buy and sell stock upto 2 transaction.cpp
+    │   │   ├── 04. Best time to buy and sell stock uoto k transaction.cpp
+    │   │   ├── 05. Buy and sell stocks with cooldown.cpp
+    │   │   └── 06. Buy and sell stocks with transaction fee.cpp
+    │   ├── 7. DP on LIS
+    │   │   ├── 01. Longest Increasing Subsequence.cpp
+    │   │   ├── 02. Print LIS.cpp
+    │   │   ├── 03. Largest Divisible Subset.cpp
+    │   │   ├── 04. Longest Bitonic Subsequence.cpp
+    │   │   └── 05. Number of LIS.cpp
+    │   ├── 8. DP on Partition
+    │   │   ├── 01. MCM.cpp
+    │   │   ├── 02. Minimum cost to cut stick.cpp
+    │   │   ├── 03. Burst Ballons.cpp
+    │   │   ├── 05. Palindorme Partionting 2.cpp
+    │   │   └── 06. Partition array for maximum sum.cpp
+    │   └── 9. DP on Squares
+    │       ├── 01. Maximal Square.cpp
+    │       └── 02. Count square submatrices.cpp
+    ├── 15. Tries
+    │   ├── 1. Theory
+    │   │   └── 01. Implement Trie (Prefix Tree).cpp
+    │   └── 2. Problems
+    │       ├── 01. Implement Trie 2.cpp
+    │       ├── 02. Complete String.cpp
+    │       ├── 03. Count distinct subsitrings.cpp
+    │       ├── 04. Bitwise basic operations.cpp
+    │       └── 05. Maximum XOR of two numbers.cpp
+    ├── 16. Strings (Hard)
+    │   └── Hard
+    │       ├── 01. Minimum number of insertions to make parenthesis valid.cpp
+    │       ├── 02. Count and Say.cpp
+    │       ├── 03. KMP or Z string matching algo.cpp
+    │       ├── 04. Longest Happy Prefix.cpp
+    │       └── 05. Shortest Palindrome.cpp
+    ├── .git
+    │   ├── branches
+    │   ├── config
+    │   ├── description
+    │   ├── HEAD
+    │   ├── hooks
+    │   │   ├── applypatch-msg.sample
+    │   │   ├── commit-msg.sample
+    │   │   ├── fsmonitor-watchman.sample
+    │   │   ├── post-update.sample
+    │   │   ├── pre-applypatch.sample
+    │   │   ├── pre-commit.sample
+    │   │   ├── pre-merge-commit.sample
+    │   │   ├── prepare-commit-msg.sample
+    │   │   ├── pre-push.sample
+    │   │   ├── pre-rebase.sample
+    │   │   ├── pre-receive.sample
+    │   │   ├── push-to-checkout.sample
+    │   │   ├── sendemail-validate.sample
+    │   │   └── update.sample
+    │   ├── index
+    │   ├── info
+    │   │   └── exclude
+    │   ├── logs
+    │   │   ├── HEAD
+    │   │   └── refs
+    │   │       ├── heads
+    │   │       │   └── main
+    │   │       └── remotes
+    │   │           └── origin
+    │   │               └── HEAD
+    │   ├── objects
+    │   │   ├── info
+    │   │   └── pack
+    │   │       ├── pack-311e8a04835b7b270d729456b828e07330aba140.idx
+    │   │       ├── pack-311e8a04835b7b270d729456b828e07330aba140.pack
+    │   │       └── pack-311e8a04835b7b270d729456b828e07330aba140.rev
+    │   ├── packed-refs
+    │   └── refs
+    │       ├── heads
+    │       │   └── main
+    │       ├── remotes
+    │       │   └── origin
+    │       │       └── HEAD
+    │       └── tags
+    └── README.md
+
+514 directories, 2262 files
